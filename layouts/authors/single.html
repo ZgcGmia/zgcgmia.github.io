@@ -1,0 +1,264 @@
+{{ define "main" }}
+<article class="article">
+  <div class="container-fluid">
+    <div class="row">
+      <!-- Left column for profile -->
+      <div class="col-lg-3 col-md-4">
+        <div class="profile-card-left sticky-top">
+          {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
+          {{ if $avatar }}
+            {{ $avatar_image := $avatar.Fill "200x200 Center" }}
+            <img class="avatar avatar-circle mb-3" src="{{ $avatar_image.RelPermalink }}" alt="{{ .Title }}">
+          {{ else }}
+            <div class="avatar-placeholder mb-3">
+              {{ substr .Title 0 1 | upper }}
+            </div>
+          {{ end }}
+          <h1 class="mb-1">{{ .Title }}</h1>
+          {{ if .Params.role }}
+            <p class="text-muted fs-5 mb-2">{{ .Params.role }}</p>
+          {{ end }}
+          {{ if .Params.organizations }}
+            <div class="mb-3">
+              {{ range .Params.organizations }}
+                <p class="fs-6 mb-1">{{ .name }}</p>
+              {{ end }}
+            </div>
+          {{ end }}
+          <!-- Social links -->
+          <div class="social-links mb-4">
+            {{ range .Params.social }}
+              <a href="{{ .link }}" target="_blank" rel="noopener" class="social-icon" title="{{ .label | default .icon }}">
+                <i class="fab fa-{{ .icon }}"></i>
+              </a>
+            {{ end }}
+          </div>
+          {{ if .Params.interests }}
+            <h5 class="mb-3"><i class="fas fa-search me-2 text-primary"></i>研究方向</h5>
+            <div class="d-flex flex-wrap justify-content-center">
+              {{ range .Params.interests }}
+                <span class="badge bg-light text-primary border border-primary me-2 mb-2 fs-6">{{ . }}</span>
+              {{ end }}
+            </div>
+          {{ end }}
+        </div>
+      </div>
+
+      <!-- Right column for content -->
+      <div class="col-lg-9 col-md-8">
+        <div class="content-card">
+          <!-- About Me -->
+          <div class="content-section" id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="card-body">
+              {{ .Content }}
+            </div>
+          </div>
+
+          <!-- Education -->
+          {{ if .Params.education.courses }}
+          <div class="content-section" id="education">
+            <h2 class="section-title">Education</h2>
+            <ul class="list-group list-group-flush">
+              {{ range .Params.education.courses }}
+                <li class="list-group-item ps-0">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <div>
+                      <h5 class="mb-0">{{ .course }}</h5>
+                      <p class="mb-0 text-muted">{{ .institution }}</p>
+                    </div>
+                    <small class="text-muted">{{ .year }}</small>
+                  </div>
+                </li>
+              {{ end }}
+            </ul>
+          </div>
+          {{ end }}
+
+          <!-- Publications -->
+          {{ if .Params.publications }}
+          <div class="content-section" id="publications">
+            <h2 class="section-title">Publications</h2>
+            <ul class="list-group list-group-flush">
+            {{ range .Params.publications }}
+              <li class="list-group-item ps-0">
+                <h5 class="mb-1">
+                  {{ if .url }}
+                    <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+                  {{ else }}
+                    {{ .title }}
+                  {{ end }}
+                </h5>
+                {{ if .venue }}
+                  <p class="mb-1"><em class="text-muted">{{ .venue }}</em></p>
+                {{ end }}
+                {{ if .description }}
+                  <p class="small text-muted mb-0">{{ .description }}</p>
+                {{ end }}
+              </li>
+            {{ end }}
+            </ul>
+          </div>
+          {{ end }}
+
+          <!-- Projects -->
+          {{ if .Params.projects }}
+          <div class="content-section" id="projects">
+            <h2 class="section-title">Projects</h2>
+            {{ range .Params.projects }}
+              <div class="card border-0 shadow-sm mb-4">
+                <div class="card-body">
+                  <div class="d-flex align-items-start">
+                    <i class="fas fa-code text-primary me-3 mt-1 fa-lg"></i>
+                    <div class="flex-grow-1">
+                      <h5 class="card-title">
+                        {{ if .url }}
+                          <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+                        {{ else }}
+                          {{ .title }}
+                        {{ end }}
+                      </h5>
+                      {{ if .description }}
+                        <div class="card-text mt-2">{{ .description | markdownify }}</div>
+                      {{ end }}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            {{ end }}
+          </div>
+          {{ end }}
+
+          <!-- More Info -->
+          {{ if or .Params.awards .Params.hobbies }}
+          <div class="content-section" id="more">
+            <h2 class="section-title">More Info</h2>
+            {{ if .Params.awards }}
+              <div class="mb-4">
+                <h4 class="mb-3"><i class="fas fa-trophy me-2 text-primary"></i>荣誉奖项</h4>
+                <ul class="list-group list-group-flush">
+                  {{ range .Params.awards }}
+                    <li class="list-group-item ps-0">
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div><i class="fas fa-award text-warning me-2"></i>{{ .title }}</div>
+                        <small class="text-muted">{{ .year }}</small>
+                      </div>
+                    </li>
+                  {{ end }}
+                </ul>
+              </div>
+            {{ end }}
+            {{ if .Params.hobbies }}
+              <div>
+                <h4 class="mb-3"><i class="fas fa-heart me-2 text-primary"></i>兴趣爱好</h4>
+                <div class="d-flex flex-wrap">
+                  {{ range .Params.hobbies }}
+                    <span class="badge bg-light text-dark border me-2 mb-2 fs-6">{{ . }}</span>
+                  {{ end }}
+                </div>
+              </div>
+            {{ end }}
+          </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<style>
+  .profile-card-left {
+    padding: 2rem;
+    text-align: center;
+    position: sticky;
+    top: 2rem;
+  }
+
+  .profile-card-left .avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  }
+
+  .profile-card-left .avatar-placeholder {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+  }
+
+  .profile-card-left h1 {
+    font-size: 1.75rem;
+  }
+
+  .social-links .social-icon {
+    font-size: 1.5rem;
+    color: #6c757d;
+    margin: 0 8px;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+
+  .social-links .social-icon:hover {
+    color: #0d6efd;
+    transform: translateY(-4px);
+  }
+
+  .content-card {
+    padding: 0 1rem;
+  }
+
+  .content-section {
+    margin-bottom: 1rem;
+  }
+
+  #about > .card-body > p:last-of-type {
+    margin-bottom: 0;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid #0d6efd;
+    display: inline-block;
+  }
+
+  .card {
+    border-radius: 15px;
+    transition: all 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08) !important;
+  }
+
+  @media (max-width: 991.98px) {
+    .profile-card-left {
+      position: static;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+  }
+  @media (max-width: 767.98px) {
+    .profile-card-left {
+        text-align: center;
+    }
+    .profile-card-left .avatar, .profile-card-left .avatar-placeholder {
+        margin-left: auto;
+        margin-right: auto;
+    }
+  }
+</style>
+
+{{ end }}

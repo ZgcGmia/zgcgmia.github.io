@@ -1,0 +1,16 @@
+{{/* People Shortcode */}}
+
+<div class="row justify-content-center people-widget">
+  <!-- Debug: Found {{ len (where site.Pages "Section" "authors") }} author pages -->
+  {{ range where site.Pages "Section" "authors" }}
+    <!-- Debug: Processing {{ .Title }} with user_groups: {{ .Params.user_groups }} -->
+    {{ if .Params.user_groups }}
+      <div class="col-12 col-sm-auto people-person">
+        <div class="portrait-title">
+          <h2>{{ .Title }}</h2>
+          {{ if .Params.role }}<h3>{{ .Params.role }}</h3>{{ end }}
+        </div>
+      </div>
+    {{ end }}
+  {{ end }}
+</div> 

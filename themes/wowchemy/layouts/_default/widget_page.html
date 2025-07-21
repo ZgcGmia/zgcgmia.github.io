@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{- /* Render all widget sections for this widget page */ -}}
+{{- $sections := .Sections }}
+{{- range .Pages }}
+  {{ .Render "section" }}
+{{- end }}
+{{- range $sections }}
+  {{ .Render "section" }}
+{{- end }}
+{{ end }}

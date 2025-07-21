@@ -1,0 +1,17 @@
+[light]
+primary = "#007cba"
+background = "#ffffff"
+link = "#007cba"
+menu_primary = "#f8f9fa"
+menu_text = "#212529"
+menu_text_active = "#007cba"
+menu_title = "#212529"
+
+[dark]
+primary = "#66b3ff"
+background = "#212529"
+link = "#66b3ff"
+menu_primary = "#343a40"
+menu_text = "#f8f9fa"
+menu_text_active = "#66b3ff"
+menu_title = "#f8f9fa" 

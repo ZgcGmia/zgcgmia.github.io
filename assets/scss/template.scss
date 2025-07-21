@@ -1,0 +1,179 @@
+// ===== 整体页面布局优化 =====
+
+// 页面标题居中对齐
+.universal-wrapper h1 {
+  text-align: center;
+}
+
+// ===== Hero Section 样式优化 =====
+.hero-section {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-section .container {
+  max-width: 1200px;
+}
+
+// Hero标题样式
+.hero-section h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+// Hero内容区域
+.hero-content {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  color: #6c757d;
+}
+
+// Hero图片优化
+.hero-media img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+// ===== CTA Section 样式优化 =====
+.cta-section {
+  background: white;
+}
+
+.cta-container {
+  text-align: center;
+  max-width: 600px;
+  margin: 3rem auto 0 auto;
+  padding-top: 2rem;
+}
+
+// CTA按钮样式优化
+.cta-group {
+  justify-content: center;
+  margin: 0;
+}
+
+.cta-group .btn {
+  padding: 1rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
+  margin: 0.5rem;
+}
+
+.cta-group .btn-primary {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+  border: none;
+  color: white;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.cta-group .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 123, 255, 0.4);
+  color: white;
+  text-decoration: none;
+}
+
+// ===== 整体页面优化 =====
+
+// 确保所有section背景为白色
+.home-section {
+  background: white !important;
+  padding: 4rem 0;
+}
+
+// 确保页面主体背景为白色
+body {
+  background: white !important;
+}
+
+// 确保容器背景为白色
+.container {
+  background: white;
+}
+
+// 第一个section（hero）的特殊处理
+.home-section:first-child {
+  padding: 6rem 0;
+}
+
+// 最后一个section的特殊处理
+.home-section:last-child {
+  padding: 4rem 0 6rem 0;
+}
+
+// 页面容器优化
+.container {
+  max-width: 1200px;
+  background: white;
+}
+
+// 确保主要内容区域背景为白色
+.main-content,
+.page-wrapper,
+.universal-wrapper {
+  background: white !important;
+}
+
+// ===== 响应式设计 =====
+@media screen and (max-width: 768px) {
+  // Hero section 移动端优化
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-content p {
+    font-size: 1.1rem;
+  }
+
+  // CTA按钮移动端优化
+  .cta-group .btn {
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    margin: 0.25rem;
+  }
+
+  // 页面间距移动端优化
+  .home-section {
+    padding: 3rem 0;
+  }
+
+  .home-section:first-child {
+    padding: 4rem 0;
+  }
+
+  .home-section:last-child {
+    padding: 3rem 0 4rem 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+
+  .hero-content p {
+    font-size: 1rem;
+  }
+
+  .cta-group .btn {
+    padding: 0.7rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}

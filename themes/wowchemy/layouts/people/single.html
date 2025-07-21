@@ -1,0 +1,32 @@
+<div>DEBUG: people/single.html loaded</div>
+{{ define "main" }}
+<article class="article">
+  <div class="article-container">
+    <div class="section-heading">
+      <h1>{{ .Title }}</h1>
+    </div>
+    {{ $groups := slice "Principal Investigators" "Members" "Alumni" }}
+    {{ range $group := $groups }}
+      {{ $people := where (where site.Pages "Section" "authors") ".Params.user_groups" "intersect" (slice $group) }}
+      {{ if gt (len $people) 0 }}
+        <h2>{{ $group }}</h2>
+        <div class="row justify-content-center people-widget">
+          {{ range $person := $people }}
+            {{ $avatar := ($person.Resources.ByType "image").GetMatch "*avatar*" }}
+            <div class="col-12 col-sm-auto people-person" style="text-align:center;margin-bottom:2em;">
+              {{ if $avatar }}
+                {{ $avatar_image := $avatar.Fill "270x270 Center" }}
+                <img class="avatar avatar-circle" src="{{ $avatar_image.RelPermalink }}" alt="Avatar" style="width:135px;height:135px;">
+              {{ end }}
+              <div class="portrait-title">
+                <h3>{{ $person.Title }}</h3>
+                {{ with $person.Params.role }}<h4>{{ . }}</h4>{{ end }}
+              </div>
+            </div>
+          {{ end }}
+        </div>
+      {{ end }}
+    {{ end }}
+  </div>
+</article>
+{{ end }} 

@@ -1,0 +1,278 @@
+{{ define "main" }}
+<article class="article">
+  <div class="article-container">
+    
+    <!-- 头部信息区域 -->
+    <div class="row mb-5">
+      <div class="col-12 col-lg-4 text-center mb-4 mb-lg-0">
+        <!-- 头像 -->
+        {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
+        {{ if $avatar }}
+          {{ $avatar_image := $avatar.Fill "300x300 Center" }}
+          <img class="avatar avatar-circle mb-4" src="{{ $avatar_image.RelPermalink }}" alt="{{ .Title }}" style="width: 220px; height: 220px; object-fit: cover; border: 5px solid #f0f0f0; box-shadow: 0 8px 25px rgba(0,0,0,0.1);">
+        {{ else }}
+          <div class="avatar-placeholder mb-4" style="width: 220px; height: 220px; border-radius: 50%; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); margin: 0 auto; display: flex; align-items: center; justify-content: center; color: white; font-size: 4rem; font-weight: bold; box-shadow: 0 8px 25px rgba(0,0,0,0.1);">
+            {{ substr .Title 0 1 | upper }}
+          </div>
+        {{ end }}
+        
+        <!-- 社交链接 -->
+        <div class="social-links mb-4">
+          {{ range .Params.social }}
+            {{ $icon := .icon }}
+            {{ $link := .link }}
+            {{ $label := .label | default .icon }}
+            <a href="{{ $link }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm me-2 mb-2" title="{{ $label }}">
+              <i class="fas fa-{{ $icon }}"></i>
+              {{ if eq $icon "envelope" }}Email{{ else if eq $icon "github" }}GitHub{{ else if eq $icon "link" }}Website{{ else }}{{ $icon | title }}{{ end }}
+            </a>
+          {{ end }}
+        </div>
+        
+        <!-- 基本信息卡片 -->
+        <div class="card border-0 shadow-sm">
+          <div class="card-body text-center">
+            <h4 class="card-title mb-2">{{ .Title }}</h4>
+            {{ if .Params.role }}
+              <p class="text-muted mb-3">{{ .Params.role }}</p>
+            {{ end }}
+            {{ if .Params.organizations }}
+              <div class="mb-3">
+                {{ range .Params.organizations }}
+                  <span class="badge bg-secondary me-1 mb-1">{{ .name }}</span>
+                {{ end }}
+              </div>
+            {{ end }}
+            {{ if .Params.bio }}
+              <p class="card-text small">{{ .Params.bio }}</p>
+            {{ end }}
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-12 col-lg-8">
+        <!-- 研究兴趣 -->
+        {{ if .Params.interests }}
+          <div class="mb-4">
+            <h3 class="mb-3"><i class="fas fa-search me-2 text-primary"></i>研究方向</h3>
+            <div class="d-flex flex-wrap">
+              {{ range .Params.interests }}
+                <span class="badge bg-primary me-2 mb-2 fs-6">{{ . }}</span>
+              {{ end }}
+            </div>
+          </div>
+        {{ end }}
+        
+        <!-- 自我介绍 -->
+        <div class="mb-4">
+          <h3 class="mb-3"><i class="fas fa-user me-2 text-primary"></i>自我介绍</h3>
+          <div class="card border-0 shadow-sm">
+            <div class="card-body">
+              {{ .Content }}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- 主要内容区域 -->
+    <div class="row">
+      <div class="col-12">
+        
+        <!-- 教育经历 -->
+        {{ if .Params.education.courses }}
+          <div class="mb-5">
+            <h3 class="mb-4"><i class="fas fa-graduation-cap me-2 text-primary"></i>教育经历</h3>
+            <div class="row">
+              {{ range .Params.education.courses }}
+                <div class="col-12 col-md-6 mb-3">
+                  <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center mb-2">
+                        <i class="fas fa-university text-primary me-3 fa-lg"></i>
+                        <div>
+                          <h5 class="card-title mb-1">{{ .course }}</h5>
+                          <h6 class="card-subtitle text-muted">{{ .institution }}</h6>
+                        </div>
+                      </div>
+                      <p class="card-text"><small class="text-muted">{{ .year }}</small></p>
+                    </div>
+                  </div>
+                </div>
+              {{ end }}
+            </div>
+          </div>
+        {{ end }}
+        
+        <!-- 学术成果 -->
+        {{ if .Params.publications }}
+          <div class="mb-5">
+            <h3 class="mb-4"><i class="fas fa-file-alt me-2 text-primary"></i>学术成果</h3>
+            {{ range .Params.publications }}
+              <div class="card border-0 shadow-sm mb-3">
+                <div class="card-body">
+                  <div class="d-flex align-items-start">
+                    <i class="fas fa-file-text text-primary me-3 mt-1"></i>
+                    <div class="flex-grow-1">
+                      <h5 class="card-title">
+                        {{ if .url }}
+                          <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+                        {{ else }}
+                          {{ .title }}
+                        {{ end }}
+                      </h5>
+                      {{ if .venue }}
+                        <p class="card-text"><em class="text-muted">{{ .venue }}</em></p>
+                      {{ end }}
+                      {{ if .description }}
+                        <p class="card-text">{{ .description }}</p>
+                      {{ end }}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            {{ end }}
+          </div>
+        {{ end }}
+        
+        <!-- 项目经历 -->
+        {{ if .Params.projects }}
+          <div class="mb-5">
+            <h3 class="mb-4"><i class="fas fa-project-diagram me-2 text-primary"></i>项目经历</h3>
+            {{ range .Params.projects }}
+              <div class="card border-0 shadow-sm mb-4">
+                <div class="card-body">
+                  <div class="d-flex align-items-start">
+                    <i class="fas fa-code text-primary me-3 mt-1"></i>
+                    <div class="flex-grow-1">
+                      <h5 class="card-title">
+                        {{ if .url }}
+                          <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+                        {{ else }}
+                          {{ .title }}
+                        {{ end }}
+                      </h5>
+                      {{ if .description }}
+                        <div class="card-text mt-3">{{ .description | markdownify }}</div>
+                      {{ end }}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            {{ end }}
+          </div>
+        {{ end }}
+        
+        <!-- 获奖经历 -->
+        {{ if .Params.awards }}
+          <div class="mb-5">
+            <h3 class="mb-4"><i class="fas fa-trophy me-2 text-primary"></i>荣誉奖项</h3>
+            <div class="row">
+              {{ range .Params.awards }}
+                <div class="col-12 col-md-6 mb-3">
+                  <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body text-center">
+                      <i class="fas fa-award fa-2x text-warning mb-3"></i>
+                      <h6 class="card-title">{{ .title }}</h6>
+                      <p class="card-text"><small class="text-muted">{{ .year }}</small></p>
+                    </div>
+                  </div>
+                </div>
+              {{ end }}
+            </div>
+          </div>
+        {{ end }}
+        
+        <!-- 兴趣爱好 -->
+        {{ if .Params.hobbies }}
+          <div class="mb-5">
+            <h3 class="mb-4"><i class="fas fa-heart me-2 text-primary"></i>兴趣爱好</h3>
+            <div class="card border-0 shadow-sm">
+              <div class="card-body">
+                <div class="d-flex flex-wrap">
+                  {{ range .Params.hobbies }}
+                    <span class="badge bg-light text-dark border me-2 mb-2 fs-6">{{ . }}</span>
+                  {{ end }}
+                </div>
+              </div>
+            </div>
+          </div>
+        {{ end }}
+        
+      </div>
+    </div>
+    
+  </div>
+</article>
+
+<style>
+.social-links a {
+  transition: all 0.3s ease;
+  border-radius: 20px;
+  padding: 8px 16px;
+}
+
+.social-links a:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15) !important;
+}
+
+.badge {
+  font-size: 0.9em;
+  border-radius: 20px;
+  padding: 8px 16px;
+}
+
+.avatar-circle {
+  transition: all 0.3s ease;
+}
+
+.avatar-circle:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2) !important;
+}
+
+.text-primary {
+  color: #007bff !important;
+}
+
+.bg-primary {
+  background-color: #007bff !important;
+}
+
+.bg-secondary {
+  background-color: #6c757d !important;
+}
+
+.bg-light {
+  background-color: #f8f9fa !important;
+}
+
+.text-warning {
+  color: #ffc107 !important;
+}
+
+@media (max-width: 768px) {
+  .avatar-circle,
+  .avatar-placeholder {
+    width: 180px !important;
+    height: 180px !important;
+  }
+  
+  .avatar-placeholder {
+    font-size: 3rem !important;
+  }
+}
+</style>
+
+{{ end }} 
