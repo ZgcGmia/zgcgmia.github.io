@@ -4,7 +4,7 @@
     <div class="row">
       <!-- Left column for profile -->
       <div class="col-lg-3 col-md-4">
-        <div class="profile-card-left sticky-top">
+        <div class="profile-card-left">
           {{ $avatar := (.Resources.ByType "image").GetMatch "*avatar*" }}
           {{ if $avatar }}
             {{ $avatar_image := $avatar.Fill "200x200 Center" }}
@@ -47,119 +47,323 @@
       <!-- Right column for content -->
       <div class="col-lg-9 col-md-8">
         <div class="content-card">
-          <!-- About Me -->
-          <div class="content-section" id="about">
-            <h2 class="section-title">About Me</h2>
-            <div class="card-body">
-              {{ .Content }}
-            </div>
-          </div>
-
-          <!-- Education -->
-          {{ if .Params.education.courses }}
-          <div class="content-section" id="education">
-            <h2 class="section-title">Education</h2>
-            <ul class="list-group list-group-flush">
-              {{ range .Params.education.courses }}
-                <li class="list-group-item ps-0">
-                  <div class="d-flex justify-content-between align-items-center">
-                    <div>
-                      <h5 class="mb-0">{{ .course }}</h5>
-                      <p class="mb-0 text-muted">{{ .institution }}</p>
-                    </div>
-                    <small class="text-muted">{{ .year }}</small>
-                  </div>
+          {{ if eq .Params.person_type "faculty" }}
+            <!-- Faculty Tab Navigation -->
+            <div class="faculty-tabs">
+              <ul class="nav nav-tabs custom-tabs mb-2" id="facultyTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link active" id="about-tab" data-bs-toggle="tab" data-bs-target="#about-content" type="button" role="tab" aria-controls="about-content" aria-selected="true">
+                    <i class="fas fa-user me-2"></i>About Me
+                  </button>
                 </li>
-              {{ end }}
-            </ul>
-          </div>
-          {{ end }}
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="research-tab" data-bs-toggle="tab" data-bs-target="#research-content" type="button" role="tab" aria-controls="research-content" aria-selected="false">
+                    <i class="fas fa-microscope me-2"></i>Research Activities
+                  </button>
+                </li>
+                {{ if .Params.academic_info.publications }}
+                <li class="nav-item" role="presentation">
+                  <button class="nav-link" id="publications-tab" data-bs-toggle="tab" data-bs-target="#publications-content" type="button" role="tab" aria-controls="publications-content" aria-selected="false">
+                    <i class="fas fa-file-alt me-2"></i>Publications
+                  </button>
+                </li>
+                {{ end }}
+              </ul>
 
-          <!-- Publications -->
-          {{ if .Params.publications }}
-          <div class="content-section" id="publications">
-            <h2 class="section-title">Publications</h2>
-            <ul class="list-group list-group-flush">
-            {{ range .Params.publications }}
-              <li class="list-group-item ps-0">
-                <h5 class="mb-1">
-                  {{ if .url }}
-                    <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+              <!-- Tab Content -->
+              <div class="tab-content" id="facultyTabsContent">
+                <!-- About Me Tab -->
+                <div class="tab-pane fade show active" id="about-content" role="tabpanel" aria-labelledby="about-tab">
+                  {{ if .Params.academic_info.bio_extended }}
+                    {{ partial "author/extended-bio.html" . }}
                   {{ else }}
-                    {{ .title }}
+                    <div class="content-section" id="about">
+                      <div class="card border-0 shadow-sm">
+                        <div class="card-body">
+                          {{ .Content }}
+                        </div>
+                      </div>
+                    </div>
                   {{ end }}
-                </h5>
-                {{ if .venue }}
-                  <p class="mb-1"><em class="text-muted">{{ .venue }}</em></p>
+
+                  <!-- Education (moved inside About Me tab) -->
+                  {{ if .Params.education.courses }}
+                  <div class="content-section mt-3" id="education">
+                    <h5 class="section-title mb-2">Education</h5>
+                    <ul class="list-group list-group-flush">
+                      {{ range .Params.education.courses }}
+                        <li class="list-group-item ps-0">
+                          <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                              <h5 class="mb-0">{{ .course }}</h5>
+                              <p class="mb-0 text-muted">{{ .institution }}</p>
+                              {{ if .description }}
+                                <p class="mb-0 small text-muted">{{ .description }}</p>
+                              {{ end }}
+                            </div>
+                            {{ if .year }}
+                              <span class="badge bg-primary rounded-pill">{{ .year }}</span>
+                            {{ end }}
+                          </div>
+                        </li>
+                      {{ end }}
+                    </ul>
+                  </div>
+                  {{ end }}
+                </div>
+
+                <!-- Research Activities Tab -->
+                <div class="tab-pane fade" id="research-content" role="tabpanel" aria-labelledby="research-tab">
+                  <div class="research-activities-container">
+                    {{ $hasResearchActivities := false }}
+                    {{ $hasTeaching := false }}
+                    {{ $hasProfessionalService := false }}
+
+                    <!-- Check if we have any research activities data -->
+                    {{ if and .Params.academic_info.research_activities (or .Params.academic_info.research_activities.invited_talks .Params.academic_info.research_activities.awards .Params.academic_info.research_activities.grants) }}
+                      {{ $hasResearchActivities = true }}
+                      {{ partial "author/academic-activities.html" . }}
+                    {{ end }}
+
+                    <!-- Check if we have teaching data -->
+                    {{ if and .Params.academic_info.teaching (gt (len .Params.academic_info.teaching) 0) }}
+                      {{ $hasTeaching = true }}
+                      {{ partial "author/teaching.html" . }}
+                    {{ end }}
+
+                    <!-- Check if we have professional service data -->
+                    {{ if .Params.academic_info.professional_service }}
+                      {{ $hasConferenceReviewer := and .Params.academic_info.professional_service.conference_reviewer (gt (len .Params.academic_info.professional_service.conference_reviewer) 0) }}
+                      {{ $hasJournalReviewer := and .Params.academic_info.professional_service.journal_reviewer (gt (len .Params.academic_info.professional_service.journal_reviewer) 0) }}
+                      {{ if or $hasConferenceReviewer $hasJournalReviewer }}
+                        {{ $hasProfessionalService = true }}
+                        {{ partial "author/professional-service.html" . }}
+                      {{ end }}
+                    {{ end }}
+
+                    <!-- Show placeholder if no research activities data -->
+                    {{ if not (or $hasResearchActivities $hasTeaching $hasProfessionalService) }}
+                      <div class="content-section" id="research-placeholder">
+                        <div class="card border-0 shadow-sm">
+                          <div class="card-body text-center py-5">
+                            <i class="fas fa-microscope text-muted mb-3" style="font-size: 3rem; opacity: 0.3;"></i>
+                            <h5 class="text-muted mb-2">Research Activities</h5>
+                            <p class="text-muted mb-0">Research activities information will be updated soon.</p>
+                          </div>
+                        </div>
+                      </div>
+                    {{ end }}
+                  </div>
+                </div>
+
+                <!-- Publications Tab -->
+                {{ if .Params.academic_info.publications }}
+                <div class="tab-pane fade" id="publications-content" role="tabpanel" aria-labelledby="publications-tab">
+                  <div style="min-height: 650px; padding: 1rem 0;">
+                    {{ if gt (len .Params.academic_info.publications) 0 }}
+                      {{ partial "author/publications.html" . }}
+                    {{ else }}
+                      <div class="content-section" id="publications-placeholder">
+                        <div class="card border-0 shadow-sm">
+                          <div class="card-body text-center py-5">
+                            <i class="fas fa-file-alt text-muted mb-3" style="font-size: 3rem; opacity: 0.3;"></i>
+                            <h5 class="text-muted mb-2">Publications</h5>
+                            <p class="text-muted mb-0">Publication list will be updated soon.</p>
+                          </div>
+                        </div>
+                      </div>
+                    {{ end }}
+                  </div>
+                </div>
+                {{ else }}
+                <div class="tab-pane fade" id="publications-content" role="tabpanel" aria-labelledby="publications-tab">
+                  <div style="min-height: 650px; padding: 1rem 0;">
+                    <div class="content-section" id="publications-placeholder">
+                      <div class="card border-0 shadow-sm">
+                        <div class="card-body text-center py-5">
+                          <i class="fas fa-file-alt text-muted mb-3" style="font-size: 3rem; opacity: 0.3;"></i>
+                          <h5 class="text-muted mb-2">Publications</h5>
+                          <p class="text-muted mb-0">Publication list will be updated soon.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
                 {{ end }}
-                {{ if .description }}
-                  <p class="small text-muted mb-0">{{ .description }}</p>
-                {{ end }}
-              </li>
+              </div>
+            </div>
+          {{ else }}
+            <!-- Non-faculty content (students, etc.) with compact layout -->
+            <div class="student-layout">
+              <div class="content-section-compact" id="about">
+                <h3 class="section-title-compact">
+                  <i class="fas fa-user me-2"></i>About Me
+                </h3>
+                <div class="card border-0 shadow-sm">
+                  <div class="card-body py-3">
+                    {{ .Content }}
+                  </div>
+                </div>
+              </div>
+
+              <!-- Education (for non-faculty) -->
+              {{ if .Params.education.courses }}
+              <div class="content-section-compact" id="education">
+                <h3 class="section-title-compact">
+                  <i class="fas fa-graduation-cap me-2"></i>Education
+                </h3>
+                <div class="card border-0 shadow-sm">
+                  <div class="card-body py-3">
+                    {{ range $index, $course := .Params.education.courses }}
+                      {{ if ne $index 0 }}
+                        <div class="education-divider my-3"></div>
+                      {{ end }}
+                      <div class="education-item">
+                        <div class="d-flex justify-content-between align-items-center">
+                          <div class="education-info-line">
+                            <span class="education-institution-inline">{{ .institution }}</span>
+                            <span class="education-separator">•</span>
+                            <span class="education-course-inline">{{ .course }}</span>
+                            {{ if .description }}
+                              <span class="education-separator">•</span>
+                              <span class="education-description-inline">{{ .description }}</span>
+                            {{ end }}
+                          </div>
+                          {{ if .year }}
+                            <span class="education-year-badge">{{ .year }}</span>
+                          {{ end }}
+                        </div>
+                      </div>
+                    {{ end }}
+                  </div>
+                </div>
+              </div>
+              {{ end }}
+
+            <!-- Student Information (for students) -->
+            {{ if and (eq .Params.person_type "student") .Params.student_info }}
+              {{ partial "author/student-info.html" . }}
             {{ end }}
-            </ul>
-          </div>
           {{ end }}
 
-          <!-- Projects -->
-          {{ if .Params.projects }}
-          <div class="content-section" id="projects">
-            <h2 class="section-title">Projects</h2>
-            {{ range .Params.projects }}
-              <div class="card border-0 shadow-sm mb-4">
-                <div class="card-body">
-                  <div class="d-flex align-items-start">
-                    <i class="fas fa-code text-primary me-3 mt-1 fa-lg"></i>
-                    <div class="flex-grow-1">
-                      <h5 class="card-title">
-                        {{ if .url }}
-                          <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
-                        {{ else }}
-                          {{ .title }}
+
+
+              <!-- Publications -->
+              {{ if .Params.publications }}
+              <div class="content-section-compact" id="publications">
+                <h3 class="section-title-compact">
+                  <i class="fas fa-file-alt me-2"></i>Publications
+                </h3>
+                <div class="card border-0 shadow-sm">
+                  <div class="card-body py-3">
+                    {{ range $index, $pub := .Params.publications }}
+                      {{ if ne $index 0 }}<hr class="my-2">{{ end }}
+                      <div class="publication-item">
+                        <h6 class="mb-1">
+                          {{ if .url }}
+                            <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+                          {{ else }}
+                            {{ .title }}
+                          {{ end }}
+                        </h6>
+                        {{ if .venue }}
+                          <p class="mb-0 small text-muted"><em>{{ .venue }}</em></p>
                         {{ end }}
-                      </h5>
-                      {{ if .description }}
-                        <div class="card-text mt-2">{{ .description | markdownify }}</div>
+                        {{ if .description }}
+                          <p class="small text-muted mb-0">{{ .description }}</p>
+                        {{ end }}
+                      </div>
+                    {{ end }}
+                  </div>
+                </div>
+              </div>
+              {{ end }}
+
+              <!-- Projects -->
+              {{ if .Params.projects }}
+              <div class="content-section-compact" id="projects">
+                <h3 class="section-title-compact">
+                  <i class="fas fa-code me-2"></i>Projects
+                </h3>
+                <div class="card border-0 shadow-sm">
+                  <div class="card-body py-3">
+                    {{ range $index, $project := .Params.projects }}
+                      {{ if ne $index 0 }}<hr class="my-2">{{ end }}
+                      <div class="project-item">
+                        <h6 class="mb-1">
+                          {{ if .url }}
+                            <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+                          {{ else }}
+                            {{ .title }}
+                          {{ end }}
+                        </h6>
+                        {{ if .description }}
+                          <p class="small text-muted mb-0">{{ .description }}</p>
+                        {{ end }}
+                      </div>
+                    {{ end }}
+                  </div>
+                </div>
+              </div>
+              {{ end }}
+
+              <!-- Awards -->
+              {{ if .Params.awards }}
+              <div class="content-section-compact" id="awards">
+                <h3 class="section-title-compact">
+                  <i class="fas fa-trophy me-2"></i>获奖经历
+                </h3>
+                <div class="card border-0 shadow-sm">
+                  <div class="card-body py-3">
+                    {{ range $index, $award := .Params.awards }}
+                      {{ if ne $index 0 }}<hr class="my-2">{{ end }}
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div><i class="fas fa-award text-warning me-2"></i>{{ .title }}</div>
+                        <small class="text-muted">{{ .year }}</small>
+                      </div>
+                    {{ end }}
+                  </div>
+                </div>
+              </div>
+              {{ end }}
+
+              <!-- Honors -->
+              {{ if .Params.honors }}
+              <div class="content-section-compact" id="honors">
+                <h3 class="section-title-compact">
+                  <i class="fas fa-star me-2"></i>荣誉称号
+                </h3>
+                <div class="card border-0 shadow-sm">
+                  <div class="card-body py-3">
+                    {{ range $index, $honor := .Params.honors }}
+                      {{ if ne $index 0 }}<hr class="my-2">{{ end }}
+                      <div class="d-flex justify-content-between align-items-center">
+                        <div><i class="fas fa-medal text-success me-2"></i>{{ .title }}</div>
+                        <small class="text-muted">{{ .year }}</small>
+                      </div>
+                    {{ end }}
+                  </div>
+                </div>
+              </div>
+              {{ end }}
+
+              <!-- Hobbies -->
+              {{ if .Params.hobbies }}
+              <div class="content-section-compact" id="hobbies">
+                <h3 class="section-title-compact">
+                  <i class="fas fa-heart me-2"></i>兴趣爱好
+                </h3>
+                <div class="card border-0 shadow-sm">
+                  <div class="card-body py-3">
+                    <div class="d-flex flex-wrap">
+                      {{ range .Params.hobbies }}
+                        <span class="badge bg-light text-dark border me-2 mb-2">{{ . }}</span>
                       {{ end }}
                     </div>
                   </div>
                 </div>
               </div>
-            {{ end }}
-          </div>
-          {{ end }}
-
-          <!-- More Info -->
-          {{ if or .Params.awards .Params.hobbies }}
-          <div class="content-section" id="more">
-            <h2 class="section-title">More Info</h2>
-            {{ if .Params.awards }}
-              <div class="mb-4">
-                <h4 class="mb-3"><i class="fas fa-trophy me-2 text-primary"></i>荣誉奖项</h4>
-                <ul class="list-group list-group-flush">
-                  {{ range .Params.awards }}
-                    <li class="list-group-item ps-0">
-                      <div class="d-flex justify-content-between align-items-center">
-                        <div><i class="fas fa-award text-warning me-2"></i>{{ .title }}</div>
-                        <small class="text-muted">{{ .year }}</small>
-                      </div>
-                    </li>
-                  {{ end }}
-                </ul>
-              </div>
-            {{ end }}
-            {{ if .Params.hobbies }}
-              <div>
-                <h4 class="mb-3"><i class="fas fa-heart me-2 text-primary"></i>兴趣爱好</h4>
-                <div class="d-flex flex-wrap">
-                  {{ range .Params.hobbies }}
-                    <span class="badge bg-light text-dark border me-2 mb-2 fs-6">{{ . }}</span>
-                  {{ end }}
-                </div>
-              </div>
-            {{ end }}
-          </div>
-          {{ end }}
+              {{ end }}
         </div>
       </div>
     </div>
@@ -167,87 +371,409 @@
 </article>
 
 <style>
+  /* 确保父容器不阻止sticky定位 */
+  .article {
+    overflow: visible;
+  }
+
+  .container-fluid {
+    overflow: visible;
+  }
+
+  .row {
+    overflow: visible;
+  }
+
+  /* 右侧内容区域调整 */
+  .col-lg-9.col-md-8 {
+    margin-left: calc(23% + 3rem);
+    width: calc(77% - 3rem);
+    padding-top: 1rem;
+  }
+
   .profile-card-left {
-    padding: 2rem;
+    padding: 1.5rem 1rem;
     text-align: center;
-    position: sticky;
-    top: 2rem;
+    position: fixed;
+    top: 80px;
+    left: 2rem;
+    width: calc(23% - 2rem);
+    height: fit-content;
+    max-height: calc(100vh - 120px);
+    overflow-y: auto;
+    z-index: 1000;
+    background-color: transparent;
+    border-radius: 0;
+    box-shadow: none;
   }
 
   .profile-card-left .avatar {
-    width: 150px;
-    height: 150px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
     object-fit: cover;
-    border: 4px solid #fff;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 3px solid #fff;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    margin-bottom: 1rem;
   }
 
   .profile-card-left .avatar-placeholder {
-    width: 150px;
-    height: 150px;
+    width: 120px;
+    height: 120px;
     border-radius: 50%;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     display: flex;
     align-items: center;
     justify-content: center;
     color: white;
-    font-size: 3rem;
+    font-size: 2.5rem;
     font-weight: bold;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
   }
 
   .profile-card-left h1 {
-    font-size: 1.75rem;
-  }
-
-  .social-links .social-icon {
     font-size: 1.5rem;
-    color: #6c757d;
-    margin: 0 8px;
-    transition: color 0.3s ease, transform 0.3s ease;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
   }
 
-  .social-links .social-icon:hover {
-    color: #0d6efd;
-    transform: translateY(-4px);
+  .profile-card-left .text-muted {
+    font-size: 0.95rem;
+    color: #6c757d !important;
+    margin-bottom: 0.75rem;
+  }
+
+  .profile-card-left .fs-6 {
+    font-size: 0.9rem !important;
+    color: #495057;
+  }
+
+  .profile-card-left .social-links {
+    margin-bottom: 1.5rem;
+  }
+
+  .profile-card-left .social-links .social-icon {
+    font-size: 1.3rem;
+    color: #6c757d;
+    margin: 0 0.4rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+  }
+
+  .profile-card-left .social-links .social-icon:hover {
+    color: #007bff;
+    transform: translateY(-2px);
+  }
+
+  .profile-card-left h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 0.75rem;
+  }
+
+  .profile-card-left .badge {
+    font-size: 0.75rem;
+    padding: 0.4rem 0.6rem;
+    margin: 0.1rem;
+    border-radius: 1rem;
   }
 
   .content-card {
     padding: 0 1rem;
   }
 
+  /* 防止标签页切换时的抖动 */
+  .tab-content {
+    height: 700px !important;
+    transition: none !important;
+    overflow-y: auto;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  .tab-pane {
+    transition: none !important;
+    animation: none !important;
+    min-height: 650px !important;
+    padding: 1rem 0;
+  }
+
+  /* 确保每个标签页都有最小高度 */
+  .tab-pane .content-section {
+    min-height: 200px;
+  }
+
+  /* 空状态时的最小高度 */
+  .research-activities-container {
+    min-height: 600px !important;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  /* 确保占位符有统一高度 */
+  #research-placeholder,
+  #publications-placeholder {
+    min-height: 500px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #research-placeholder .card,
+  #publications-placeholder .card {
+    min-height: 400px !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #research-placeholder .card-body,
+  #publications-placeholder .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 350px;
+  }
+
   .content-section {
+    margin-bottom: 2rem;
+  }
+
+  .content-section:last-child {
     margin-bottom: 1rem;
   }
 
-  #about > .card-body > p:last-of-type {
+  .card-body > p:last-of-type {
     margin-bottom: 0;
   }
 
   .section-title {
     font-size: 1.6rem;
     font-weight: bold;
-    margin-bottom: 1rem;
+    margin-bottom: 1.5rem;
     padding-bottom: 0.4rem;
     border-bottom: 2px solid #0d6efd;
     display: inline-block;
+    color: #2c3e50;
   }
 
   .card {
     border-radius: 15px;
     transition: all 0.3s ease;
+    border: none;
   }
 
   .card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(0,0,0,0.08) !important;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1) !important;
+  }
+
+  .text-justify {
+    text-align: justify;
+    line-height: 1.6;
+  }
+
+  .bio-section {
+    padding: 1rem 0;
+  }
+
+  .bio-section:not(:last-child) {
+    border-bottom: 1px solid #e9ecef;
+  }
+
+  /* Custom Tab Styles */
+  .faculty-tabs {
+    margin-top: 1rem;
+  }
+
+  .custom-tabs {
+    border-bottom: 2px solid #e9ecef;
+    margin-bottom: 2rem;
+  }
+
+  .custom-tabs .nav-link {
+    border: none;
+    border-bottom: 3px solid transparent;
+    background: none;
+    color: #6c757d;
+    font-weight: 500;
+    padding: 1rem 1.5rem;
+    margin-right: 1rem;
+    border-radius: 0;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+
+  .custom-tabs .nav-link:hover {
+    color: #0d6efd;
+    background-color: #f8f9fa;
+    border-bottom-color: #0d6efd;
+  }
+
+  .custom-tabs .nav-link.active {
+    color: #0d6efd;
+    background-color: transparent;
+    border-bottom-color: #0d6efd;
+    font-weight: 600;
+  }
+
+  .custom-tabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #0d6efd, #6610f2);
+    border-radius: 2px 2px 0 0;
+  }
+
+  .tab-content {
+    min-height: 400px;
+  }
+
+  .tab-pane {
+    animation: fadeIn 0.3s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .research-activities-container .content-section {
+    margin-bottom: 1rem;
+  }
+
+  .research-activities-container .content-section:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Professional Service 特殊优化 */
+  .research-activities-container #professional-service {
+    margin-bottom: 0.75rem;
+  }
+
+  .research-activities-container #professional-service:last-child {
+    margin-bottom: 0;
+  }
+
+  /* 进一步减少Professional Service内部间距 */
+  .research-activities-container #professional-service .card {
+    margin-bottom: 0;
+  }
+
+  /* About Me tab optimizations */
+  #about-content {
+    min-height: 650px !important;
+    padding: 1rem 0;
+  }
+
+  #about-content .content-section {
+    margin-bottom: 1rem;
+  }
+
+  #about-content .content-section:last-child {
+    margin-bottom: 0;
+  }
+
+  #about-content .content-section:first-child {
+    margin-top: 0;
+  }
+
+  /* Reduce card padding in About Me */
+  #about-content .card-body {
+    padding: 0.75rem;
+  }
+
+  /* Optimize section titles in About Me */
+  #about-content .section-title {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.2rem;
+    margin-top: 0;
+  }
+
+  /* Reduce tab content top padding */
+  .tab-content {
+    padding-top: 0;
+  }
+
+  .tab-pane {
+    padding-top: 0;
+  }
+
+  /* Subsection titles for Research Activities tab */
+  .subsection-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #2c3e50;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #e9ecef;
+  }
+
+  @media (max-width: 768px) {
+    .custom-tabs .nav-link {
+      padding: 0.75rem 1rem;
+      margin-right: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .faculty-tabs {
+      margin-top: 0.5rem;
+    }
+
+    .custom-tabs {
+      margin-bottom: 1.5rem;
+    }
   }
 
   @media (max-width: 991.98px) {
     .profile-card-left {
-      position: static;
+      position: static !important;
+      left: auto !important;
+      width: auto !important;
       text-align: center;
       margin-bottom: 2rem;
+      max-height: none;
+      overflow-y: visible;
+      box-shadow: none;
+      border-radius: 0;
+      background-color: transparent;
+    }
+
+    .col-lg-9.col-md-8 {
+      margin-left: 0 !important;
+      width: 100% !important;
+    }
+  }
+
+  /* 确保在大屏幕上保持fixed效果 */
+  @media (min-width: 992px) {
+    .profile-card-left {
+      position: fixed !important;
+      top: 80px !important;
+      left: 2rem !important;
+      width: calc(23% - 2rem) !important;
+      background-color: transparent !important;
+      box-shadow: none !important;
+    }
+
+    .col-lg-9.col-md-8 {
+      margin-left: calc(23% + 3rem) !important;
+      width: calc(77% - 3rem) !important;
     }
   }
   @media (max-width: 767.98px) {
@@ -259,6 +785,184 @@
         margin-right: auto;
     }
   }
+
+  /* 紧凑布局样式 - 用于Students和Intern */
+  .student-layout {
+    max-width: 100%;
+  }
+
+  .content-section-compact {
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title-compact {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #e9ecef;
+  }
+
+  .section-title-compact i {
+    color: #007bff;
+  }
+
+  /* 教育经历紧凑样式 */
+  .education-item h6 {
+    color: #2c3e50;
+    font-size: 1rem;
+  }
+
+  /* 教育经历分隔线 - 更柔和的样式 */
+  .education-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, #e9ecef 20%, #e9ecef 80%, transparent);
+    border: none;
+    margin: 1rem 0;
+  }
+
+  /* 教育经历学位样式 */
+  .education-degree {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  /* 教育经历学校样式 */
+  .education-institution {
+    color: #6c757d;
+    font-size: 0.875rem;
+  }
+
+  /* 教育经历年份徽章 - 更柔和的配色 */
+  .education-year-badge {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    color: #495057;
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    border: 1px solid #dee2e6;
+    white-space: nowrap;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+  }
+
+  /* 教育经历一行显示样式 */
+  .education-info-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    line-height: 1.4;
+  }
+
+  .education-institution-inline {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+
+  .education-course-inline {
+    color: #495057;
+    font-weight: 500;
+    font-size: 0.9rem;
+  }
+
+  .education-description-inline {
+    color: #6c757d;
+    font-size: 0.85rem;
+    font-style: italic;
+  }
+
+  .education-separator {
+    color: #dee2e6;
+    font-weight: bold;
+    margin: 0 0.25rem;
+  }
+
+  /* 响应式设计 - 小屏幕时换行 */
+  @media (max-width: 768px) {
+    .education-info-line {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.25rem;
+    }
+
+    .education-separator {
+      display: none;
+    }
+  }
+
+  /* 发表论文紧凑样式 */
+  .publication-item h6 {
+    color: #2c3e50;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+
+  .publication-item h6 a {
+    color: #007bff;
+  }
+
+  .publication-item h6 a:hover {
+    color: #0056b3;
+  }
+
+  /* 项目紧凑样式 */
+  .project-item h6 {
+    color: #2c3e50;
+    font-size: 1rem;
+  }
+
+  .project-item h6 a {
+    color: #007bff;
+  }
+
+  .project-item h6 a:hover {
+    color: #0056b3;
+  }
+
+  /* 减少卡片内边距 */
+  .student-layout .card-body {
+    padding: 1rem !important;
+  }
+
+  /* 优化间距 */
+  .student-layout .border-top {
+    border-color: #e9ecef !important;
+  }
+
+  /* 分隔线样式 */
+  .student-layout hr {
+    margin: 0.75rem 0;
+    border-color: #e9ecef;
+  }
+
+  /* 徽章样式优化 */
+  .student-layout .badge {
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+  }
 </style>
+
+<!-- Bootstrap JavaScript for tabs functionality -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+
+<script>
+// Initialize Bootstrap tabs
+document.addEventListener('DOMContentLoaded', function() {
+  // Initialize all tab triggers
+  var triggerTabList = [].slice.call(document.querySelectorAll('#facultyTabs button[data-bs-toggle="tab"]'));
+  triggerTabList.forEach(function (triggerEl) {
+    var tabTrigger = new bootstrap.Tab(triggerEl);
+
+    triggerEl.addEventListener('click', function (event) {
+      event.preventDefault();
+      tabTrigger.show();
+    });
+  });
+});
+</script>
 
 {{ end }}

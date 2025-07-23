@@ -7,6 +7,9 @@ title: ZGC AGI # Website name
 baseurl: '' # Website URL
 copyright: '' # Footer text, e.g. '© {year} Me'
 
+# Build future-dated content
+buildFuture: true
+
 ############################
 ## LANGUAGE
 ############################

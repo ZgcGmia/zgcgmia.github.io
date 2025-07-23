@@ -1,5 +1,6 @@
 ---
-title: Publicly available talks
+title: Blogs
+type: talks
 
 # View.
 #   1 = List
@@ -12,3 +13,5 @@ header:
   caption: ""
   image: ""
 ---
+
+Our blogs cover research insights, engineering practices, product thinking, and team experiences in the field of artificial intelligence and beyond.

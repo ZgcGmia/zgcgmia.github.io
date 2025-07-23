@@ -1,0 +1,156 @@
+{{ if .Params.student_info }}
+  <!-- Research Interests -->
+  {{ if .Params.student_info.research_interests }}
+  <div class="content-section" id="research-interests">
+    <h2 class="section-title">
+      <i class="fas fa-lightbulb me-2"></i>Research Interests
+    </h2>
+    <div class="card border-0 shadow-sm">
+      <div class="card-body">
+        <div class="d-flex flex-wrap">
+          {{ range .Params.student_info.research_interests }}
+            <span class="badge bg-primary me-2 mb-2 fs-6 px-3 py-2">
+              <i class="fas fa-star me-1"></i>{{ . }}
+            </span>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+  {{ end }}
+
+  <!-- Projects -->
+  {{ if .Params.student_info.projects }}
+  <div class="content-section" id="student-projects">
+    <h2 class="section-title">
+      <i class="fas fa-project-diagram me-2"></i>Projects
+    </h2>
+    <div class="projects-grid">
+      {{ range .Params.student_info.projects }}
+        <div class="card border-0 shadow-sm mb-4">
+          <div class="card-body">
+            <div class="d-flex align-items-start">
+              <div class="project-icon me-3 mt-1">
+                <i class="fas fa-code text-primary fa-lg"></i>
+              </div>
+              <div class="flex-grow-1">
+                <h5 class="project-title mb-2">
+                  {{ if .url }}
+                    <a href="{{ .url }}" target="_blank" class="text-decoration-none">{{ .title }}</a>
+                  {{ else }}
+                    {{ .title }}
+                  {{ end }}
+                </h5>
+                {{ if .description }}
+                  <p class="project-description text-muted mb-3">{{ .description | markdownify }}</p>
+                {{ end }}
+                {{ if .technologies }}
+                  <div class="technologies mb-2">
+                    {{ range .technologies }}
+                      <span class="badge bg-light text-dark me-1 mb-1">{{ . }}</span>
+                    {{ end }}
+                  </div>
+                {{ end }}
+                {{ if .links }}
+                  <div class="project-links">
+                    {{ range .links }}
+                      <a href="{{ .url }}" target="_blank" class="btn btn-outline-primary btn-sm me-2">
+                        <i class="fas fa-external-link-alt me-1"></i>{{ .name }}
+                      </a>
+                    {{ end }}
+                  </div>
+                {{ end }}
+              </div>
+            </div>
+          </div>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+  {{ end }}
+
+  <!-- Awards -->
+  {{ if .Params.student_info.awards }}
+  <div class="content-section" id="student-awards">
+    <h2 class="section-title">
+      <i class="fas fa-trophy me-2"></i>Awards & Achievements
+    </h2>
+    <div class="card border-0 shadow-sm">
+      <div class="card-body">
+        <div class="awards-list">
+          {{ range .Params.student_info.awards }}
+            <div class="award-item mb-3 pb-3 {{ if not (eq . (index $.Params.student_info.awards (sub (len $.Params.student_info.awards) 1))) }}border-bottom{{ end }}">
+              <div class="d-flex justify-content-between align-items-start">
+                <div class="award-info">
+                  <h6 class="award-title mb-1">
+                    <i class="fas fa-medal text-warning me-2"></i>{{ .name }}
+                  </h6>
+                  {{ if .description }}
+                    <p class="award-description text-muted mb-0">{{ .description }}</p>
+                  {{ end }}
+                </div>
+                {{ if .year }}
+                  <span class="badge bg-primary">{{ .year }}</span>
+                {{ end }}
+              </div>
+            </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+  {{ end }}
+{{ end }}
+
+<style>
+.project-title {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.project-description {
+  line-height: 1.5;
+}
+
+.project-icon {
+  width: 32px;
+  text-align: center;
+}
+
+.technologies .badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.award-item {
+  transition: all 0.3s ease;
+}
+
+.award-item:hover {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: -1rem;
+  margin-bottom: 1rem;
+}
+
+.award-title {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.award-description {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 576px) {
+  .d-flex.justify-content-between {
+    flex-direction: column;
+  }
+  
+  .badge {
+    margin-top: 0.5rem;
+    align-self: flex-start;
+  }
+}
+</style>

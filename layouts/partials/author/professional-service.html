@@ -1,0 +1,214 @@
+{{ if .Params.academic_info.professional_service }}
+<div class="content-section" id="professional-service">
+  <h5 class="subsection-title mb-1">
+    <i class="fas fa-hands-helping me-2"></i>Professional Service
+  </h5>
+
+  <div class="card border-0 shadow-sm">
+    <div class="card-body p-1">
+      <!-- 检查是否有任何服务内容 -->
+      {{ $hasConferenceReviewer := and .Params.academic_info.professional_service.conference_reviewer (gt (len .Params.academic_info.professional_service.conference_reviewer) 0) }}
+      {{ $hasJournalReviewer := and .Params.academic_info.professional_service.journal_reviewer (gt (len .Params.academic_info.professional_service.journal_reviewer) 0) }}
+
+      {{ if or $hasConferenceReviewer $hasJournalReviewer }}
+        <!-- 使用网格布局优化空间利用 -->
+        <div class="row g-2">
+          {{ if $hasConferenceReviewer }}
+            <div class="col-12 {{ if $hasJournalReviewer }}col-lg-6{{ end }}">
+              <div class="service-category">
+                <h6 class="category-title mb-2">
+                  <i class="fas fa-users me-2 text-primary"></i>Conference Reviewer
+                </h6>
+                <div class="service-list">
+                  {{ range .Params.academic_info.professional_service.conference_reviewer }}
+                    {{ $items := split . ", " }}
+                    {{ if gt (len $items) 1 }}
+                      <!-- 如果是逗号分隔的多个会议，分别显示 -->
+                      {{ range $items }}
+                        <div class="service-item mb-1">
+                          <div class="d-flex align-items-center">
+                            <i class="fas fa-check-circle text-success me-2" style="font-size: 0.7rem;"></i>
+                            <span class="service-text">{{ trim . " " }}</span>
+                          </div>
+                        </div>
+                      {{ end }}
+                    {{ else }}
+                      <!-- 单个条目 -->
+                      <div class="service-item mb-1">
+                        <div class="d-flex align-items-center">
+                          <i class="fas fa-check-circle text-success me-2" style="font-size: 0.7rem;"></i>
+                          <span class="service-text">{{ . }}</span>
+                        </div>
+                      </div>
+                    {{ end }}
+                  {{ end }}
+                </div>
+              </div>
+            </div>
+          {{ end }}
+
+          {{ if $hasJournalReviewer }}
+            <div class="col-12 {{ if $hasConferenceReviewer }}col-lg-6{{ end }}">
+              <div class="service-category">
+                <h6 class="category-title mb-2">
+                  <i class="fas fa-journal-whills me-2 text-primary"></i>Journal Reviewer
+                </h6>
+                <div class="service-list">
+                  {{ range .Params.academic_info.professional_service.journal_reviewer }}
+                    <div class="service-item mb-1">
+                      <div class="d-flex align-items-start">
+                        <i class="fas fa-check-circle text-info me-2 mt-1" style="font-size: 0.7rem;"></i>
+                        <span class="service-text">{{ . }}</span>
+                      </div>
+                    </div>
+                  {{ end }}
+                </div>
+              </div>
+            </div>
+          {{ end }}
+        </div>
+      {{ else }}
+        <!-- 空状态显示 -->
+        <div class="text-center text-muted py-3">
+          <i class="fas fa-info-circle me-2"></i>
+          <span class="small">Professional service information will be updated soon.</span>
+        </div>
+      {{ end }}
+    </div>
+  </div>
+</div>
+{{ end }}
+
+<style>
+/* Professional Service 优化样式 */
+#professional-service .card-body {
+  padding: 0.75rem !important;
+}
+
+#professional-service .subsection-title {
+  margin-bottom: 0.5rem !important;
+  font-size: 1.1rem;
+}
+
+.service-category {
+  padding: 0.1rem 0;
+  margin-bottom: 0.25rem;
+}
+
+.service-category:last-child {
+  margin-bottom: 0;
+}
+
+.category-title {
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem !important;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid #e9ecef;
+}
+
+.service-item {
+  transition: all 0.2s ease;
+  border-radius: 0.25rem;
+  padding: 0.2rem 0.4rem;
+  margin-bottom: 0.15rem !important;
+  background-color: #f8f9fa;
+  border-left: 3px solid transparent;
+}
+
+.service-item:hover {
+  background-color: #e9ecef !important;
+  transform: translateX(2px);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  border-left-color: #007bff;
+}
+
+.service-item:last-child {
+  margin-bottom: 0 !important;
+}
+
+.service-text {
+  line-height: 1.2;
+  color: #495057;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.service-list {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+/* 网格布局优化 */
+.row.g-2 {
+  margin: 0;
+  --bs-gutter-x: 0.5rem;
+  --bs-gutter-y: 0.25rem;
+}
+
+.row.g-2 > .col-12 {
+  padding: 0.1rem;
+}
+
+/* 空状态样式 */
+.text-center.text-muted {
+  background-color: #f8f9fa;
+  border-radius: 0.5rem;
+  border: 1px dashed #dee2e6;
+}
+
+/* 响应式优化 */
+@media (max-width: 991px) {
+  .service-category {
+    margin-bottom: 0.75rem;
+  }
+
+  .service-category:last-child {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  #professional-service .card-body {
+    padding: 0.5rem !important;
+  }
+
+  #professional-service .subsection-title {
+    margin-bottom: 0.4rem !important;
+    font-size: 1rem;
+  }
+
+  .service-text {
+    font-size: 0.75rem;
+  }
+
+  .category-title {
+    font-size: 0.85rem;
+    margin-bottom: 0.3rem !important;
+  }
+
+  .service-item {
+    padding: 0.15rem 0.3rem;
+    margin-bottom: 0.1rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  #professional-service .card-body {
+    padding: 0.4rem !important;
+  }
+
+  .service-text {
+    font-size: 0.7rem;
+  }
+
+  .category-title {
+    font-size: 0.8rem;
+  }
+
+  .service-item {
+    padding: 0.1rem 0.25rem;
+  }
+}
+</style>

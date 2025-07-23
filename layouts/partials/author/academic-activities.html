@@ -1,0 +1,93 @@
+{{ if .Params.academic_info.research_activities.invited_talks }}
+<div class="content-section" id="research-activities">
+  <div class="card border-0 shadow-sm">
+    <div class="card-body p-3">
+      <h5 class="mb-3">
+        <i class="fas fa-microphone me-2 text-primary"></i>Invited Talks
+      </h5>
+
+      <div class="talks-list">
+        {{ range .Params.academic_info.research_activities.invited_talks }}
+          <div class="talk-item mb-2 p-2 border-start border-2 border-primary bg-light rounded-end">
+            <div class="d-flex justify-content-between align-items-center flex-wrap">
+              <h6 class="talk-title mb-0 fw-bold me-3">{{ .title }}</h6>
+              {{ if .links }}
+                <div class="talk-links d-flex flex-wrap">
+                  {{ range .links }}
+                    <a href="{{ .url }}" target="_blank" rel="noopener" class="btn btn-outline-primary btn-sm me-1 mb-1" style="font-size: 0.7rem; padding: 0.2rem 0.4rem;">
+                      <i class="fas fa-external-link-alt me-1"></i>{{ .name }}
+                    </a>
+                  {{ end }}
+                </div>
+              {{ end }}
+            </div>
+          </div>
+        {{ end }}
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}
+
+<style>
+.talk-item {
+  transition: all 0.2s ease;
+  border-radius: 0.375rem;
+}
+
+.talk-item:hover {
+  background-color: #f8f9fa !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  /* 移除过度的变换效果 */
+}
+
+.talk-title {
+  color: #2c3e50;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  flex-grow: 1;
+}
+
+.talk-links {
+  flex-shrink: 0;
+}
+
+.talk-links .btn {
+  border-width: 1px;
+  font-weight: 500;
+  border-radius: 15px;
+}
+
+.talk-links .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* 响应式布局 */
+@media (max-width: 768px) {
+  .talk-item .d-flex {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .talk-title {
+    margin-bottom: 0.5rem !important;
+    font-size: 0.9rem;
+  }
+
+  .talk-links {
+    width: 100%;
+  }
+
+  .talk-links .btn {
+    font-size: 0.65rem !important;
+    padding: 0.15rem 0.3rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .talk-title {
+    font-size: 0.85rem;
+  }
+}
+</style>
