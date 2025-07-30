@@ -1,6 +1,6 @@
 ---
-title: "Value"
-summary: Describe our value as a research group
+# title: "我们的价值观"
+summary: 描述我们作为研究团队的核心价值观
 # date: "2021-09-28T00:00:00Z"
 
 # Optional header image (relative to `assets/media/` folder).
@@ -9,26 +9,23 @@ header:
   image: ""
 ---
 
+## 关于我们的价值观
 
+### 🚀 行动优先，快速迭代
 
-The values are being discussed and agreed upon, so stay tuned!
-<!-- #### What are our values?
-We are committed to advancing diversity, equity, and inclusion (DEI) in science. We are mindful that there are still barriers to participating in science based on socioeconomic status, race, gender, culture, as well as many other factors. We believe active efforts are needed to overcome these barriers and help the scientific community become truly inclusive. We believe that science is improved by diversity in the backgrounds and experiences of teams. Good science can be done by anyone.
+在快速变化的技术浪潮中，**速度是我们的核心竞争力**。我们信奉"行动胜于空谈"，采用敏捷开发和快速迭代的方法，将想法迅速转化为可验证的原型和产品。
 
-#### What are we doing to advance these values?
-Current lab members come from diverse geographic, socioeconomic and cultural backgrounds, and participate in a variety of DEI efforts and programs. We encourage students from different backgrounds to apply to positions in the lab.
+我们不畏惧在实践中学习和调整，因为我们相信，持续的行动和试错是抓住机遇、实现价值的最快路径。
 
-Some particularly relevant resources at MIT BCS and EECS to support DEI efforts include the MIT [summer research program](https://bcs.mit.edu/diversity-equity-and-inclusion-bcs-and-building-46/outreach/mit-summer-research-program-msrp), and the [post-bac research program](https://bcs.mit.edu/diversity-equity-and-inclusion-bcs-and-building-46/outreach/research-scholars-program). See [here](https://bcs.mit.edu/diversity-equity-and-inclusion-bcs-and-building-46) for more links.
+### 🔬 深度探索，理解本质
 
-To make the lab diverse and more equitable, we actively seek out candidates from underrepresented groups. To ensure that the lab is an inclusive and supportive environment, we conduct periodic anonymous surveys and group meetings to gather feedback on inclusion and help identify potential issues.
+我们不止步于技术的表层应用，而是致力于**探究其底层原理和未来潜力**。目前，我们深入研究大模型、多模态、智能体等人工智能领域的前沿技术。
 
-#### Making science more accessible
-We acknowledge that people have different needs and responsibilities. Parents, for example, may need to leave work at a certain time every day to pick up their children. The lab is committed to supporting the needs of all lab members to the greatest extent possible, for instance by offering flexibility with work hours and work location.
+我们不仅关注"如何实现"，更追问"为何如此"以及"未来可能"。
 
-If financial resources are impeding you from participating in research, please feel free to reach out to us, and we will try our best to help you get the resources you need.
+### 🤝 专长驱动，协同致胜
 
-Open-source: We have and will continue to make our code for every research project publicly available. We will also share recorded talks and tutorials freely available on the web.
+我们汇聚了在**算法研究、系统工程、产品设计**等方面拥有深厚专长的团队成员。我们相信，通过营造一个互相信任、高度默契、理念一致的团队氛围，能够最大化激发每个成员的潜力。
 
-#### How you can help us improve
+形成强大的团队合力，共同应对复杂挑战，实现宏伟目标。
 
-As a group, we are all continuing to learn about how to best support diversity, equity, and inclusion. We will revisit and update this statement at least once a year. If you think that something important is missing in this statement, please feel free to let us know. You can write to any of our lab members, including the principal investigator, Robert Yang (yanggr@mit.edu). -->

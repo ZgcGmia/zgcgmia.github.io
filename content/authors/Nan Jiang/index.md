@@ -16,7 +16,7 @@ role: Research Assistant
 # Organizations/Affiliations
 organizations:
 - name: ZGC
-  url: ""
+  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 - name: UCLouvain
   url: ""
 
@@ -37,17 +37,43 @@ education:
     institution: Catholic University of Louvain
     year: 2017 - 2020
 
+# Publications (学术成果)
+publications:
+  - title: "待补充"
+    url: ""
+    venue: ""
+
+# Projects (项目经历)
+projects:
+  - title: "待补充"
+    url: ""
+    description: "待补充"
+
+# Awards (获奖经历)
+awards:
+  - title: "待补充"
+    year: ""
+
+# Honors (荣誉称号)
+honors:
+  - title: "table tennis"
+    year: ""
+
+# Personal interests/hobbies (兴趣爱好)
+hobbies:
+- table tennis
+
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-- icon: envelope
-  icon_pack: fas
-  link: "mailto:cloosnathan@gmail.com"
+# - icon: envelope
+#   icon_pack: fas
+#   link: "mailto:cloosnathan@gmail.com"
 - icon: github
   icon_pack: fab
-  link: https://github.com/nacloos
+  link: https://github.com/Yilin-Cheng23
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 - icon: cv

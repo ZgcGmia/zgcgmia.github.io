@@ -10,29 +10,52 @@ authors:
 superuser: false
 
 # Role/position
-role: Master Student
+role: Research Assistant
 
 # Organizations/Affiliations
 organizations:
-- name: MIT
+- name: ZGC
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include computational neuroscience and reinforcement learning.
+bio: I am a master's student at the University of Science and Technology of China, currently pursuing an internship at Zhongguancun Academy.
 
 interests:
-- Computational Neuroscience
-- Reinforcement Learning
-- Emotion
+- 大模型智能体
 
 education:
   courses:
-  - course: MEng in Computer Science
-    institution: Massachusetts Institute of Technology
-    year: 2022 - Present
-  - course: BS in Computer Science, Brain and Cognitive Sciences
-    institution: Massachusetts Institute of Technology
-    year: 2018 - 2022
+  - course: Master in Information Science and Technology
+    institution: University of Science and Technology of China
+    year: Present
+  - course: Bachelor of Computer Science and Technology
+    institution: University of Science and Technology of China
+
+# Publications (学术成果)
+# publications:
+#   - title: "待补充"
+#     url: ""
+#     venue: ""
+
+# Projects (项目经历)
+# projects:
+#   - title: "待补充"
+#     url: ""
+#     description: "待补充"
+
+# Awards (获奖经历)
+awards:
+  - title: "中国科学技术大学优秀学生奖学金金奖"
+    year: "2019.10"
+
+# Honors (荣誉称号)
+# honors:
+#   - title: "待补充"
+#     year: ""
+
+# Personal interests/hobbies (兴趣爱好)
+hobbies:
+- 看书
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -56,6 +79,5 @@ email: ""
 user_groups:
 - Intern
 ---
-I am a research assistant with a background in computer science and cognitive science. I am interested in understanding why and how humans experience emotion. I am exploring how to model motivation with Robert Yang in a reinforcement learning framework.
 
-Feel free to reach out if you would ever like to chat!
+I am a master's student at the University of Science and Technology of China, currently pursuing an internship at Zhongguancun Academy. My research interests include Agentic Reinforcement Learning, Multimodal Large Language Models, and Vision-Language Alignment.

@@ -19,21 +19,21 @@ role: researcher
 # Organizations/Affiliations
 organizations:
 - name: ZGC
-  url: ""
+  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: I am an ICoN Postdoctoral Fellow at MIT, primarily working with Guangyu Robert Yang, Mehrdad Jazayeri, and Michael Halassa. My primary interests lie at the intersection of systems neuroscience and artificial intelligence, where I use tools from deep learning and large-scale data analysis to reverse engineer neural circuits.
 
 interests:
-- Computational Neuroscience
-- Artificial Intelligence
+- Large model agent
+- quantitative investment
 
 # 扩展的学术信息
 academic_info:
   # 详细简介（支持中英文）
   bio_extended:
-    en: "I am an ICoN Postdoctoral Fellow at MIT, primarily working with Guangyu Robert Yang, Mehrdad Jazayeri, and Michael Halassa. My primary interests lie at the intersection of systems neuroscience and artificial intelligence, where I use tools from deep learning and large-scale data analysis to reverse engineer neural circuits."
-    zh: "导师姓名：段易通。担任职务：北京中关村学院导师。主要研究领域：1. 大语言模型智能体：构建能够自主研究探索、解决复杂任务的智能体系统，包括智能体的自我反思与迭代进化机制、动态代码生成与工具调用、长效记忆与知识积累等。2. AI驱动的量化投资研究：将前沿AI技术融入现代投资理论，构建数据驱动的智能化投资决策框架，包括投资因子的自动化挖掘、宏观经济指标与资产价格的预测建模、动态风险管理与最优资产配置策略等。简介：清华大学交叉信息研究院计算机博士，研究聚焦于深度学习与量化金融的交叉领域，尤其关注大语言模型智能体的前沿应用，曾担任清华大学量化投资协会会长，主导负责过多家券商、基金公司的科研合作项目，在人工智能国际顶级会议上发表多篇AI+金融交叉方向论文。"
+    en: "He holds a Ph.D. in Computer Science from the Institute of Cross-Disciplinary Information Sciences at Tsinghua University. His research focuses on the intersection of deep learning and quantitative finance, with a particular focus on cutting-edge applications of large language model agents. He has served as president of the Tsinghua University Quantitative Investment Association, has led scientific research cooperation projects for many securities firms and fund companies, and has published many papers on the intersection of AI and finance at top international conferences on artificial intelligence."
+    zh: "清华大学交叉信息研究院计算机博士，研究聚焦于深度学习与量化金融的交叉领域，尤其关注大语言模型智能体的前沿应用，曾担任清华大学量化投资协会会长，主导负责过多家券商、基金公司的科研合作项目，在人工智能国际顶级会议上发表多篇AI+金融交叉方向论文。"
 
   # 研究活动（待补充）
   research_activities:
@@ -49,38 +49,37 @@ academic_info:
 
   # 发表论文
   publications:
-    - title: "Advancing Artificial General Intelligence through Multi-Modal Learning"
-      authors: ["YiTong Duan", "Shuxin Zheng", "Yu Shi"]
-      venue: "Nature Machine Intelligence"
-      year: 2024
+    - title: "FactorGCL: A Hypergraph-Based Factor Model with Temporal Residual Contrastive Learning for Stock Returns Prediction"
+      authors: ["Y Duan", "W Wang", "J Li"]
+      venue: "Proceedings of the AAAI Conference on Artificial Intelligence"
+      volume: "39 (1)"
+      pages: "173-181"
+      year: 2025
+      citations: 0
 
-    - title: "Efficient Training of Large Language Models with Distributed Computing"
-      authors: ["YiTong Duan", "Jiyan He", "Chang Liu"]
-      venue: "Proceedings of the International Conference on Machine Learning"
-      year: 2023
-
-    - title: "Neural Architecture Search for Transformer Models"
-      authors: ["YiTong Duan", "Guangyu Robert Yang"]
-      venue: "arXiv"
-      arxiv: "2301.12345"
-      year: 2023
-
-    - title: "Scalable Deep Learning Infrastructure for AI Research"
-      authors: ["YiTong Duan", "Yu Shi", "Shuxin Zheng"]
-      venue: "IEEE Transactions on Parallel and Distributed Systems"
+    - title: "FactorVAE: A probabilistic dynamic factor model based on variational autoencoder for predicting cross-sectional stock returns"
+      authors: ["Y Duan", "L Wang", "Q Zhang", "J Li"]
+      venue: "Proceedings of the AAAI conference on artificial intelligence"
+      volume: "36 (4)"
+      pages: "4468-4476"
       year: 2022
+      citations: 78
+
+    - title: "Towards generalizable reinforcement learning for trade execution"
+      authors: ["C Zhang", "Y Duan", "X Chen", "J Chen", "J Li", "L Zhao"]
+      venue: "arXiv preprint"
+      arxiv: "2307.11685"
+      year: 2023
+      citations: 12
 
 education:
   courses:
-  - course: PhD in Neuroscience
-    institution: Stanford University
-    year: 2016 - 2022
-  - course: MS in Computer Science
-    institution: Stanford University
-    year: 2015 - 2017
-  - course: BS in Mathematics
-    institution: Stanford University
-    year: 2011-2015
+  - course: PhD
+    institution: Institute of Interdisciplinary Information Sciences, Tsinghua University
+    year: 2019 - 2025
+  - course: Bachelor of Physics
+    institution: School of Physics, Beihang University
+    year: 2015 - 2019
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -114,20 +113,10 @@ user_groups:
 - Faculty
 ---
 
-导师姓名：段易通
-
-担任职务：北京中关村学院导师
-
-主要研究领域：
-
-1. 大语言模型智能体：构建能够自主研究探索、解决复杂任务的智能体系统，包括智能体的自我反思与迭代进化机制、动态代码生成与工具调用、长效记忆与知识积累等。
-
-2. AI驱动的量化投资研究：将前沿AI技术融入现代投资理论，构建数据驱动的智能化投资决策框架，包括投资因子的自动化挖掘、宏观经济指标与资产价格的预测建模、动态风险管理与最优资产配置策略等。
-
-简介：清华大学交叉信息研究院计算机博士，研究聚焦于深度学习与量化金融的交叉领域，尤其关注大语言模型智能体的前沿应用，曾担任清华大学量化投资协会会长，主导负责过多家券商、基金公司的科研合作项目，在人工智能国际顶级会议上发表多篇AI+金融交叉方向论文。
 
 
-个人经历
+
+<!-- 个人经历
 
 教育经历：
 
@@ -143,4 +132,4 @@ user_groups:
 
 2.Yitong Duan, Lei Wang, Qizhong Zhang, Jian Li. FactorVAE: A Probabilistic Dynamic Factor Model Based on Variational Autoencoder for Predicting Cross-Sectional Stock Returns. AAAI 2022.
 
-3.Chuhang Zhang*, Yitong Duan*, Xiaoyu Chen, Jianyu Chen, Jian Li, Li Zhao. Towards Generalizable Reinforcement Learning for Trade Execution. IJCAI 2023.
+3.Chuhang Zhang*, Yitong Duan*, Xiaoyu Chen, Jianyu Chen, Jian Li, Li Zhao. Towards Generalizable Reinforcement Learning for Trade Execution. IJCAI 2023. -->

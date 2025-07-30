@@ -15,21 +15,53 @@ role: PhD Student@UCAS
 # Organizations/Affiliations
 organizations:
 - name: ZGC
-  url: ""
+  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
-# bio: 
+bio: I am a joint Ph.D. student at Zhongguancun Academy and the AMSS, CAS. My research interests include generative artificial intelligence and reinforcement learning.
 
 interests:
-- Computational Neuroscience
-- Learning
-- Plasticity
+- 大模型智能体
+- 强化学习
 
 education:
   courses:
-  - course: BS in Bioengineering and EECS
-    institution: UC Berkeley
-    year: 2018-2022
+  - course: PhD in Mathematics
+    institution: Academy of Mathematics and Systems Science, Chinese Academy of Sciences
+    year: 2024 - Present
+  - course: Bachelor of Mathematics and Applied Mathematics
+    institution: University of Chinese Academy of Sciences
+    year: 2020 - 2024
+
+# Publications (学术成果)
+publications:
+  - title: "No Free Lunch: Rethinking Internal Feedback for LLM Reasoning"
+    url: "https://arxiv.org/abs/2506.17219"
+    venue: "arXiv preprint"
+    arxiv: "2506.17219"
+    year: 2025
+
+# Projects (项目经历)
+# projects:
+#   - title: "待补充"
+#     url: ""
+#     description: "待补充"
+
+# Awards (获奖经历)
+awards:
+  - title: "中国科学院大学学业奖学金"
+    year: "2024"
+
+# # Honors (荣誉称号)
+# honors:
+#   - title: "待补充"
+#     year: ""
+
+# Personal interests/hobbies (兴趣爱好)
+hobbies:
+- 健身
+- 打游戏
+- 围棋
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -59,8 +91,6 @@ email: ""
 user_groups:
 - Students
 ---
-Hi! I'm Katheryn, a research assistant with a background in computer science and bioengineering. After witnessing the ability of the brain to recover from traumatic injuries like strokes and surgery, I want to study how our brains are capable of such incredible transformations. 
+I am a joint Ph.D. student at Zhongguancun Academy and the AMSS, CAS. My research interests include generative artificial intelligence and reinforcement learning.
 
-I previously assisted at the Adesnik Lab at UC Berkeley working with two-photon calcium imaging data. Now I want to utilize my computational background to model the brain and its capabilities.
 
-Feel free to email me if you would ever like to chat or ask questions!

@@ -11,29 +11,53 @@ weight: 50
 superuser: false
 
 # Role/position
-role: Master Student
+role: Research Assistant
 
 # Organizations/Affiliations
 organizations:
 - name: ZGC
-  url: ""
+  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include computational neuroscience and reinforcement learning.
+bio: I'm currently an undergraduate student major in computer science at the Chinese University of Hong Kong, interning at Zhongguancun Institute of Artificial Intelligence.
 
 interests:
-- Computational Neuroscience
-- Reinforcement Learning
-- Emotion
+- 大模型
+- 计算机视觉
 
 education:
   courses:
-  - course: MEng in Computer Science
-    institution: Massachusetts Institute of Technology
-    year: 2022 - Present
-  - course: BS in Computer Science, Brain and Cognitive Sciences
-    institution: Massachusetts Institute of Technology
-    year: 2018 - 2022
+  - course: Bachelor of Computer Science and Technology
+    institution: The Chinese University of Hong Kong
+    year: In Progress
+
+# Publications (学术成果)
+# publications:
+#   - title: "待补充"
+#     url: ""
+#     venue: ""
+
+# Projects (项目经历)
+# projects:
+#   - title: "待补充"
+#     url: ""
+#     description: "待补充"
+
+# Awards (获奖经历)
+awards:
+  - title: "Dean's List of Engineering Faculty"
+    year: ""
+  - title: "ELITE Stream Scholarship"
+    year: ""
+
+# Honors (荣誉称号)
+# honors:
+#   - title: "待补充"
+#     year: ""
+
+# Personal interests/hobbies (兴趣爱好)
+hobbies:
+- 篮球
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -57,7 +81,6 @@ email: ""
 user_groups:
 - Intern
 ---
-I am a research assistant with a background in computer science and cognitive science. I am interested in understanding why and how humans experience emotion. I am exploring how to model motivation with Robert Yang in a reinforcement learning framework.
 
-Feel free to reach out if you would ever like to chat!
+I'm currently an undergraduate student major in computer science at the Chinese University of Hong Kong, interning at Zhongguancun Institute of Artificial Intelligence. My research interests include Large Language Model and Computer Vision.
 

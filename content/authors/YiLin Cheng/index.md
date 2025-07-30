@@ -16,26 +16,64 @@ role: PhD Student@Fudan
 # Organizations/Affiliations
 organizations:
 - name: ZGC
-  url: ""
+  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include affective neuroscience and human-AI interaction.
 
 interests:
-- Cognitive Science
-- Affective Neuroscience
-- Human-AI interaction
-- Neuro-inspired AI
+- Large model agents
+- mathematical optimization
+
 
 education:
   courses:
-  - course: PhD in Electrical Engineering and Computer Science
-    institution: Massachusetts Institute of Technology
-    year: 2021 - Present
+  - course: PhD in Statistics
+    institution: Fudan University
+    year: 2023 - 2028 (expected)
+  - course: Bachelor of Mathematics
+    institution: Hunan University
+    year: 2019 - 2023
 
-  - course: BSE in Electrical Engineering
-    institution: Princeton University
-    year: 2017 - 2021
+# Publications (学术成果)
+# publications:
+#   - title: "待补充"
+#     url: ""
+#     venue: ""
+
+# Projects (项目经历)
+projects:
+  - title: "大语言模型长上下文工程算法设计"
+    url: ""
+    description: "构建复杂任务数据集并设计自动上下文管理算法，提升模型在多模态长序列场景下的推理能力。（进行中）"
+  - title: "数据驱动的大规模优化问题理论与算法研究"
+    url: ""
+    description: "数据驱动的大规模优化问题理论、应用及其求解算法的设计、开发与分析，已完成改进半光滑牛顿法提高非线性半定规划求解效率研究"
+  - title: "随机脉冲微分方程的现代非线性方法研究"
+    url: ""
+    description: "现代非线性方法研究随机脉冲微分方程的存在性理论、周期问题及在金融等领域相关应用，利用拓扑度与迭合度理论，证明了二阶非线性随机脉冲微分方程周期解的存在性、有界性与边界值性质。"
+
+# Awards (获奖经历)
+awards:
+  - title: "全国大学生数学建模竞赛多届国家一等奖、国家二等奖，教育部大学生在线全国优秀论文奖（全国前0.024%）"
+    year: ""
+  - title: "华为杯第二十届中国研究生数学建模竞赛国家二等奖"
+    year: ""
+  - title: "挑战杯全国大学生课外学术科技作品竞赛省级银奖"
+    year: ""
+  - title: "全国大学生电子商务竞赛省级金奖"
+    year: ""
+  - title: "全国宝钢优秀学生奖"
+    year: "2022"
+
+# Honors (荣誉称号)
+# honors:
+#   - title: "待补充"
+#     year: ""
+
+# Personal interests/hobbies (兴趣爱好)
+hobbies:
+- 乒乓球
 
 
 # Social/Academic Networking
@@ -66,7 +104,6 @@ email: ""
 user_groups:
 - Students
 ---
-My ultimate research motivation is equipping AI models with empathy and socio-emotional awareness. I am currently exploring computational theory of mind, neural bases of empathic processes, and the functional role of moods in decision making, for the purposes of maximizing well-being in multi-agent environments.
 
-Previously, I worked on projects exploring Bayesian inverse planning, applying pedagogical reasoning to safety-critical human-robot interactions, the role of conventions in human-AI collaboration, as well as real-time detection of traumatic brain injury.
 
+I am a joint Ph.D. student at Zhongguancun College and the Academy of Mathematics and Systems Science (AMSS), Chinese Academy of Sciences. Previously, I obtained my bachelor's degree in mathematics from the University of Chinese Academy of Sciences. My previous study and research experience has focused on mathematics, statistics, and quantitative finance, especially high-dimensional statistics. Currently, I am interested in areas such as generative artificial intelligence and reinforcement learning, and I would like to explore agentic RL.

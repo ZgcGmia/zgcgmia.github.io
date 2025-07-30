@@ -18,15 +18,15 @@ role: researcher
 # Organizations/Affiliations
 organizations:
 - name: ZGC
-  url: "https://www.bjzgca.edu.cn/"
+  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: "中国科学技术大学网络空间安全学院在读博士生，研究方向为人工智能驱动的科学研究（AI for Science）和人工智能安全，本科毕业于中国科学技术大学计算机学院。他曾参加过人工智能模型和隐私、安全和版权保护等相关的研究。"
 
 interests:
-- "大模型"
-- "生成式人工智能"
-- "智能体系统"
+- Large Model
+- Generative AI
+- Agent Systems
 
 # 扩展的学术信息
 academic_info:
@@ -50,57 +50,105 @@ academic_info:
   # 发表论文
   publications:
     - title: "Predicting equilibrium distributions for molecular systems with deep learning"
-      authors: ["Shuxin Zheng", "Jiyan He", "Chang Liu", "et al."]
-      venue: "nature machine intelligence"
+      authors: ["S Zheng", "J He", "C Liu", "Y Shi", "Z Lu", "W Feng", "F Ju", "J Wang", "J Zhu", "Y Min", "et al."]
+      venue: "Nature Machine Intelligence"
+      volume: "6 (5)"
+      pages: "558-567"
       year: 2024
-      pages: "1-10"
+      citations: 140
 
-    - title: "Towards Generalist Prompting for Large Language Models by Mental Models"
-      authors: ["Haoxiang Guan", "Jiyan He", "Shuxin Zheng", "et al."]
-      venue: "arXiv"
-      arxiv: "2402.18252"
+    - title: "Benchmarking graphormer on large-scale molecular modeling datasets"
+      authors: ["Y Shi", "S Zheng", "G Ke", "Y Shen", "J You", "J He", "S Luo", "C Liu", "D He", "TY Liu"]
+      venue: "arXiv preprint"
+      arxiv: "2203.04810"
+      year: 2022
+      citations: 88
+
+    - title: "Exploring the limits of differentially private deep learning with group-wise clipping"
+      authors: ["J He", "X Li", "D Yu", "H Zhang", "J Kulkarni", "YT Lee", "A Backurs", "N Yu", "J Bian"]
+      venue: "ICLR 2023"
+      year: 2022
+      citations: 58
+
+    - title: "Aqualora: Toward white-box protection for customized stable diffusion models via watermark lora"
+      authors: ["W Feng", "W Zhou", "J He", "J Zhang", "T Wei", "G Li", "T Zhang", "W Zhang", "N Yu"]
+      venue: "ICML 2024"
       year: 2024
+      citations: 31
 
-    - title: "Control Risk for Potential Misuse of Artificial Intelligence in Science"
-      authors: ["Jiyan He", "Weitao Feng", "Yaosen Min", "et al."]
-      venue: "arXiv"
+    - title: "Control risk for potential misuse of artificial intelligence in science"
+      authors: ["J He", "W Feng", "Y Min", "J Yi", "K Tang", "S Li", "J Zhang", "K Chen", "W Zhou", "X Xie", "et al."]
+      venue: "arXiv preprint"
       arxiv: "2312.06632"
       year: 2023
+      citations: 11
 
-    - title: "Catch You Everything Everywhere: Guarding Textual Inversion via Concept Watermarking"
-      authors: ["Weitao Feng", "Jiyan He", "Jie Zhang", "et al."]
-      venue: "arXiv"
+    - title: "Catch you everything everywhere: Guarding textual inversion via concept watermarking"
+      authors: ["W Feng", "J He", "J Zhang", "T Zhang", "W Zhou", "W Zhang", "N Yu"]
+      venue: "arXiv preprint"
       arxiv: "2309.05940"
       year: 2023
+      citations: 11
 
-    - title: "Benchmarking Graphormer on Large-Scale Molecular Modeling Datasets"
-      authors: ["Yu Shi", "Shuxin Zheng", "Guolin Ke", "et al."]
-      venue: "arXiv"
-      arxiv: "2203.04810"
-      year: 2023
-
-    - title: "Exploring the Limits of Differentially Private Deep Learning with Group-wise Clipping"
-      authors: ["Jiyan He", "Xuechen Li", "Da Yu", "et al."]
-      venue: "arXiv"
-      arxiv: "2212.01539"
+    - title: "Masked molecule modeling: A new paradigm of molecular representation learning for chemistry understanding"
+      authors: ["J He", "K Tian", "S Luo", "Y Min", "S Zheng", "Y Shi", "D He", "H Liu", "N Yu", "L Wang", "et al."]
+      venue: "arXiv preprint"
       year: 2022
+      citations: 7
 
-    - title: "Masked Molecule Modeling: A New Paradigm of Molecular Representation Learning for Chemistry Understanding"
-      authors: ["Jiyan He", "Yaosen Min", "Yu Shi", "et al."]
-      venue: "未完整显示"
-      year: 2022
+    - title: "Physical Consistency Bridges Heterogeneous Data in Molecular Multi-Task Learning"
+      authors: ["Y Ren", "D Zheng", "C Liu", "P Jin", "Y Shi", "L Huang", "J He", "S Luo", "T Qin", "TY Liu"]
+      venue: "NeurIPS 2024"
+      year: 2024
+      citations: 2
+
+    - title: "RedChronos: A Large Language Model-Based Log Analysis System for Insider Threat Detection in Enterprises"
+      authors: ["C Li", "Z Zhu", "J He", "X Zhang"]
+      venue: "arXiv preprint"
+      arxiv: "2503.02702"
+      year: 2025
+      citations: 1
+
+    - title: "Sparse Autoencoders Reveal Interpretable Structure in Small Gene Language Models"
+      authors: ["H Guan", "J He", "J Zhang"]
+      venue: "arXiv preprint"
+      arxiv: "2507.07486"
+      year: 2025
+      citations: 0
+
+    - title: "No Free Lunch: Rethinking Internal Feedback for LLM Reasoning"
+      authors: ["Y Zhang", "Z Zhang", "H Guan", "Y Cheng", "Y Duan", "C Wang", "Y Wang", "S Zheng", "et al."]
+      venue: "arXiv preprint"
+      arxiv: "2506.17219"
+      year: 2025
+      citations: 0
+
+    - title: "Modeling Earth-Scale Human-Like Societies with One Billion Agents"
+      authors: ["H Guan", "J He", "L Fan", "Z Ren", "S He", "X Yu", "Y Chen", "S Zheng", "TY Liu", "Z Liu"]
+      venue: "arXiv preprint"
+      arxiv: "2506.12078"
+      year: 2025
+      citations: 0
+
+    - title: "Towards Generalist Prompting for Large Language Models by Mental Models"
+      authors: ["H Guan", "J He", "S Zheng", "EH Chen", "W Zhang", "N Yu"]
+      venue: "arXiv preprint"
+      arxiv: "2402.18252"
+      year: 2024
+      citations: 0
+
+    - title: "Tracing the Misuse of Personalized Textual Embeddings for Text-to-Image Models"
+      authors: ["W Feng", "J He", "J Zhang", "T Wei", "W Zhou", "Q Guo", "W Zhang", "T Zhang", "N Yu"]
+      venue: "ICLR 2025 Workshop on Navigating and Addressing Data Problems for Foundation Models"
+      year: 2025
+      citations: 0
 
 education:
   courses:
-  - course: Postdoc training
-    institution: Columbia University
-    year: 2018-2021
-  - course: PhD in Neuroscience
-    institution: New York University
-    year: 2013-2018
-  - course: BS in Physics
-    institution: Peking University
-    year: 2008-2012
+  - course: PhD in Cyberspace Security
+    institution: School of Cyberspace Security, University of Science and Technology of China
+  - course: Bachelor of Computer Science
+    institution: School of Computer Science, University of Science and Technology of China
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

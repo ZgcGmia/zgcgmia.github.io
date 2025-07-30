@@ -13,7 +13,7 @@ design:
 
 <div class="hero-content">
 
-Welcome to Futuresis. We are a newly formed AI organization dedicated to building the intelligent systems of the future. Artificial intelligence is developing at an astonishing pace and is becoming a key force in driving social progress and change. Our mission is to open up a new era of individual and organizational capabilities using cutting-edge AI technology as an engine.
+We are a newly formed AI organization dedicated to building the intelligent systems of the future. Artificial intelligence is developing at an astonishing pace and is becoming a key force in driving social progress and change. Our mission is to open up a new era of individual and organizational capabilities using cutting-edge AI technology as an engine.
 
 </div>
 

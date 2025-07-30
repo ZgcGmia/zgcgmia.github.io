@@ -33,7 +33,33 @@ education:
   courses:
   - course: BS in Computer Science and Technologies (Artificial Intelligence)
     institution: Institute for Interdisciplinary Information Sciences, Tsinghua University
-    year: 2019 - 
+    year: 2019 -
+
+# Publications (学术成果)
+publications:
+  - title: "待补充"
+    url: ""
+    venue: ""
+
+# Projects (项目经历)
+projects:
+  - title: "待补充"
+    url: ""
+    description: "待补充"
+
+# Awards (获奖经历)
+awards:
+  - title: "待补充"
+    year: ""
+
+# Honors (荣誉称号)
+honors:
+  - title: "待补充"
+    year: ""
+
+# Personal interests/hobbies (兴趣爱好)
+hobbies:
+- 待补充
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

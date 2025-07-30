@@ -80,37 +80,139 @@ academic_info:
   # 发表论文
   publications:
     - title: "Predicting equilibrium distributions for molecular systems with deep learning"
-      authors: ["Shuxin Zheng", "Jiyan He", "Chang Liu", "et al."]
+      authors: ["S Zheng", "J He", "C Liu", "Y Shi", "Z Lu", "W Feng", "F Ju", "J Wang", "J Zhu", "Y Min", "et al."]
       venue: "Nature Machine Intelligence"
+      volume: "6 (5)"
+      pages: "558-567"
       year: 2024
-      pages: "1-10"
+      citations: 140
 
-    - title: "Towards Generalist Prompting for Large Language Models by Mental Models"
-      authors: ["Haoxiang Guan", "Jiyan He", "Shuxin Zheng", "et al."]
-      venue: "arXiv"
-      arxiv: "2402.18252"
-      year: 2024
+    - title: "Do Transformers Really Perform Badly for Graph Representation?"
+      authors: ["C Ying", "T Cai", "S Luo", "S Zheng", "G Ke", "D He", "Y Shen", "TY Liu"]
+      venue: "Thirty-Fifth Conference on Neural Information Processing Systems (NIPS)"
+      year: 2021
+      citations: 1760
 
-    - title: "Benchmarking Graphormer on Large-Scale Molecular Modeling Datasets"
-      authors: ["Yu Shi", "Shuxin Zheng", "Guolin Ke", "et al."]
-      venue: "arXiv"
+    - title: "On layer normalization in the transformer architecture"
+      authors: ["R Xiong", "Y Yang", "D He", "K Zheng", "S Zheng", "C Xing", "H Zhang", "Y Lan", "et al."]
+      venue: "Proceedings of the 37th International Conference on Machine Learning"
+      year: 2020
+      citations: 1360
+
+    - title: "Asynchronous stochastic gradient descent with delay compensation"
+      authors: ["S Zheng", "Q Meng", "T Wang", "W Chen", "N Yu", "ZM Ma", "TY Liu"]
+      venue: "Proceedings of the 34th International Conference on Machine Learning, PMLR"
+      year: 2017
+      citations: 406
+
+    - title: "Invertible Image Rescaling"
+      authors: ["M Xiao", "S Zheng", "C Liu", "Y Wang", "D He", "G Ke", "J Bian", "Z Lin", "TY Liu"]
+      venue: "European Conference on Computer Vision (ECCV) 2020"
+      pages: "126-144"
+      year: 2020
+      citations: 309
+
+    - title: "Cross-Iteration Batch Normalization"
+      authors: ["Z Yao", "Y Cao", "S Zheng", "G Huang", "S Lin"]
+      venue: "IEEE Conference on Computer Vision and Pattern Recognition (CVPR)"
+      year: 2020
+      citations: 154
+
+    - title: "One transformer can understand both 2d & 3d molecular data"
+      authors: ["S Luo", "T Chen", "Y Xu", "S Zheng", "TY Liu", "L Wang", "D He"]
+      venue: "ICLR 2022"
+      year: 2022
+      citations: 134
+
+    - title: "Deep learning for prediction of the air quality response to emission changes"
+      authors: ["J Xing", "S Zheng", "D Ding", "JT Kelly", "S Wang", "S Li", "T Qin", "M Ma", "Z Dong", "et al."]
+      venue: "Environmental science & technology"
+      volume: "54 (14)"
+      pages: "8589-8600"
+      year: 2020
+      citations: 116
+
+    - title: "Benchmarking graphormer on large-scale molecular modeling datasets"
+      authors: ["Y Shi", "S Zheng", "G Ke", "Y Shen", "J You", "J He", "S Luo", "C Liu", "D He", "TY Liu"]
+      venue: "arXiv preprint"
       arxiv: "2203.04810"
-      year: 2023
-
-    - title: "Graph Neural Networks for Molecular Property Prediction"
-      authors: ["Shuxin Zheng", "Yu Shi", "Guangyu Robert Yang"]
-      venue: "Journal of Chemical Information and Modeling"
-      year: 2023
-
-    - title: "Deep Learning Methods for Scientific Computing"
-      authors: ["Shuxin Zheng", "YiTong Duan", "Jiyan He"]
-      venue: "Nature Computational Science"
       year: 2022
+      citations: 88
 
-    - title: "AI for Science: Accelerating Scientific Discovery with Machine Learning"
-      authors: ["Shuxin Zheng", "Chang Liu", "Yu Shi"]
+    - title: "How could Neural Networks understand Programs?"
+      authors: ["D Peng", "S Zheng", "Y Li", "G Ke", "D He", "TY Liu"]
+      venue: "Proceedings of International Conference on Machine Learning (ICML)"
+      year: 2021
+      citations: 75
+
+    - title: "Molecule generation for target protein binding with structural motifs"
+      authors: ["Z Zhang", "Y Min", "S Zheng", "Q Liu"]
+      venue: "The eleventh international conference on learning representations"
+      year: 2023
+      citations: 72
+
+    - title: "The impact of large language models on scientific discovery: a preliminary study using gpt-4"
+      authors: ["MR AI4Science", "MA Quantum"]
+      venue: "arXiv preprint"
+      arxiv: "2311.07361"
+      year: 2023
+      citations: 70
+
+    - title: "Your transformer may not be as powerful as you expect"
+      authors: ["S Luo", "S Li", "S Zheng", "TY Liu", "L Wang", "D He"]
+      venue: "Advances in Neural Information Processing Systems"
+      volume: "35"
+      pages: "4301-4315"
+      year: 2022
+      citations: 65
+
+    - title: "Stable, Fast and Accurate: Kernelized Attention with Relative Positional Encoding"
+      authors: ["S Luo", "S Li", "T Cai", "D He", "D Peng", "S Zheng", "G Ke", "L Wang", "TY Liu"]
+      venue: "Advances in Neural Information Processing Systems, 2021 (NeurIPS 2021)"
+      year: 2021
+      citations: 60
+
+    - title: "Scalable emulation of protein equilibrium ensembles with generative deep learning"
+      authors: ["S Lewis", "T Hempel", "J Jiménez-Luna", "M Gastegger", "Y Xie", "AYK Foong", "et al."]
       venue: "Science"
+      volume: "eadv9817"
+      year: 2025
+      citations: 41
+
+    - title: "π-SGD: Optimizing ReLU Neural Networks in its Positively Scale-Invariant Space"
+      authors: ["Q Meng", "S Zheng", "H Zhang", "W Chen", "Q Ye", "ZM Ma", "TY Liu"]
+      venue: "Proceedings of the 7th International Conference on Learning Representations"
+      year: 2018
+      citations: 40
+
+    - title: "Invertible rescaling network and its extensions"
+      authors: ["M Xiao", "S Zheng", "C Liu", "Z Lin", "TY Liu"]
+      venue: "International Journal of Computer Vision"
+      volume: "131 (1)"
+      pages: "134-159"
+      year: 2023
+      citations: 36
+
+    - title: "Quantized training of gradient boosting decision trees"
+      authors: ["Y Shi", "G Ke", "Z Chen", "S Zheng", "TY Liu"]
+      venue: "Advances in neural information processing systems"
+      volume: "35"
+      pages: "18822-18833"
       year: 2022
+      citations: 33
+
+    - title: "Modeling Lost Information in Lossy Image Compression"
+      authors: ["Y Wang", "M Xiao", "C Liu", "S Zheng", "TY Liu"]
+      venue: "arXiv preprint"
+      arxiv: "2006.11999"
+      year: 2020
+      citations: 32
+
+    - title: "Capacity control of relu neural networks by basis-path norm"
+      authors: ["S Zheng", "Q Meng", "H Zhang", "W Chen", "N Yu", "TY Liu"]
+      venue: "Proceedings of the 33rd AAAI Conference on Artificial Intelligence"
+      year: 2018
+      citations: 27
 
 # 联系方式
 # contact_info:
