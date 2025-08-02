@@ -6,7 +6,7 @@ title: Fuqiang Wang
 authors:
 - Fuqiang Wang
 
-weight: 20
+weight: 40
 # Is this the primary user of the site?
 superuser: false
 
@@ -15,7 +15,7 @@ role: Research Assistant
 
 # Organizations/Affiliations
 organizations:
-- name: MIT
+- name: ZGC
   url: ""
 
 # Short bio (displayed in user profile at end of posts)
@@ -27,43 +27,43 @@ interests:
 - Language
 - Reinforcement Learning
 
-education:
-  courses:
-  - course: PhD in Theoretical Neuroscience
-    institution: Weizmann Institute of Science
-    year: 2017 - 2021
-  - course: MS in Theoretical Physics
-    institution: Sapienza University of Rome
-    year: 2015 - 2017
-  - course: BS in Physics
-    institution: Sapienza University of Rome
-    year: 2015 - 2017
+# education:
+#   courses:
+#   - course: PhD in Theoretical Neuroscience
+#     institution: Weizmann Institute of Science
+#     year: 2017 - 2021
+#   - course: MS in Theoretical Physics
+#     institution: Sapienza University of Rome
+#     year: 2015 - 2017
+#   - course: BS in Physics
+#     institution: Sapienza University of Rome
+#     year: 2015 - 2017
 
-# Publications (学术成果)
-publications:
-  - title: "待补充"
-    url: ""
-    venue: ""
+# # Publications (学术成果)
+# publications:
+#   - title: "待补充"
+#     url: ""
+#     venue: ""
 
-# Projects (项目经历)
-projects:
-  - title: "待补充"
-    url: ""
-    description: "待补充"
+# # Projects (项目经历)
+# projects:
+#   - title: "待补充"
+#     url: ""
+#     description: "待补充"
 
-# Awards (获奖经历)
-awards:
-  - title: "待补充"
-    year: ""
+# # Awards (获奖经历)
+# awards:
+#   - title: "待补充"
+#     year: ""
 
-# Honors (荣誉称号)
-honors:
-  - title: "待补充"
-    year: ""
+# # Honors (荣誉称号)
+# honors:
+#   - title: "待补充"
+#     year: ""
 
 # Personal interests/hobbies (兴趣爱好)
-hobbies:
-- 待补充
+# hobbies:
+# - 待补充
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

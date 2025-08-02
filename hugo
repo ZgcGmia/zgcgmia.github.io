@@ -1,0 +1,23 @@
+#!/bin/bash
+
+# Hugo wrapper script that defaults to port 8000
+# This script intercepts 'hugo server' commands and adds default port
+
+# Get the real hugo binary path
+HUGO_BIN=$(which hugo)
+
+# Check if this is a server command
+if [[ "$1" == "server" ]]; then
+    # Check if port is already specified
+    if [[ "$*" != *"--port"* ]] && [[ "$*" != *"-p"* ]]; then
+        # Add default port 8000 and bind to 0.0.0.0 for external access
+        echo "Using default port 8000 for development (accessible via https://fq-dev.int.hejiyan.com:8000/)"
+        exec $HUGO_BIN server --port 8000 --bind 0.0.0.0 --baseURL https://fq-dev.int.hejiyan.com "${@:2}"
+    else
+        # Port already specified, use as-is
+        exec $HUGO_BIN "$@"
+    fi
+else
+    # Not a server command, pass through
+    exec $HUGO_BIN "$@"
+fi

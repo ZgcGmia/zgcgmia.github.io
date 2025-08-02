@@ -6,7 +6,7 @@ title: Kefei Chen
 authors:
 - Kefei Chen
 
-weight: 40
+weight: 60
 # Is this the primary user of the site?
 superuser: false
 
@@ -19,59 +19,77 @@ role: Research Assistant
 organizations:
 - name: Tsinghua University
   url: ""
+- name: Zhongguancun Academy
+  url: ""
 
 # Short bio (displayed in user profile at end of posts)
-bio: 
+bio: Master's student in Computer Science and Technology at Tsinghua University, interning at Zhongguancun Academy. Research interests in quantitative investing and building intelligent agents with LLMs for the financial domain.
 
 interests:
-- Computational Neuroscience
-- Memory
-- Brain-like Computing
-- Robust and Interpretable AI
+- Quantitative Investing
+- Large Language Model Agents
+- Financial Technology
 
 education:
   courses:
-  - course: BS in Computer Science and Technologies (Artificial Intelligence)
+  - course: MS in Computer Science and Technology
     institution: Institute for Interdisciplinary Information Sciences, Tsinghua University
-    year: 2019 -
+    year: 2025 - Present
+  - course: BS in Finance (Digital Finance Program)
+    institution: School of Finance, Nankai University
+    year: 2021 - 2025
 
 # Publications (学术成果)
-publications:
-  - title: "待补充"
-    url: ""
-    venue: ""
+# publications:
+#   - title: "待补充"
+#     url: ""
+#     venue: ""
 
 # Projects (项目经历)
 projects:
-  - title: "待补充"
+  - title: "Fundamental Factor Research"
     url: ""
-    description: "待补充"
+    description: "Collaborated to replicate fundamental factors from HXZ(2019), conducted empirical research on economic volatility using frequency factor models, and proposed a filtering mechanism. Authored a research paper as first author."
+  - title: "Research Assistant at Corporate Finance Research Center"
+    url: ""
+    description: "Served as research assistant at Nankai University Corporate Finance Research Center, responsible for tracking and analyzing macroeconomic data."
+  - title: "Factor Mining Workflow Design"
+    url: ""
+    description: "Designed and built a comprehensive factor mining workflow system."
 
 # Awards (获奖经历)
 awards:
-  - title: "待补充"
+  - title: "Outstanding Graduate of Nankai University"
+    year: "2023"
+  - title: "National Scholarship"
+    year: ""
+  - title: "First Prize in National College Mathematics Competition"
+    year: ""
+  - title: "Second Prize in Tianjin College Student Innovation and Entrepreneurship Training Project"
+    year: ""
+  - title: "Three Good Students of Nankai University"
     year: ""
 
 # Honors (荣誉称号)
 honors:
-  - title: "待补充"
-    year: ""
+  - title: "Outstanding Graduate"
+    year: "2023"
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 待补充
+- Volleyball
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-- icon: envelope
-  icon_pack: fas
-  link: "mailto:duany19@mails.tsinghua.edu.cn"
-- icon: github
-  icon_pack: fab
-  link: https://github.com/dy0607
+# - icon: envelope
+#   icon_pack: fas
+#   link: "mailto:duany19@mails.tsinghua.edu.cn"
+# - icon: github
+#   icon_pack: fab
+#   link: https://github.com/dy0607
 
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
@@ -83,11 +101,11 @@ user_groups:
 - Intern
 ---
 
-As a senior undergraduate student studying artificial intelligence, I'm constantly amazed by the transformative power of AI in our world. However, with the exciting progress of deep learning, our understanding of intelligence still remains limited. 
+I am currently a Master's student in Computer Science and Technology at Tsinghua University, interning at Zhongguancun Academy. My research interests lie in quantitative investing and building intelligent agents with LLMs for the financial domain.
 
-First, how to describe the computations happening in our brain? How do these computational principles give rise to 1) the various findings of neural data in neuroscience research, 2) our behaviors, like learning and memory, and 3) our consciousness of self and pursuit of self-realization? Sometimes, however, it is more convenient to ask the inverse question, i.e., with the findings of the experimentalist, what model should we use to best describe these results? What do these models tell us about the underlying mechanisms of our brain?
+My academic journey began at Nankai University, where I completed my undergraduate studies in Finance with a focus on Digital Finance. During this time, I developed a strong foundation in both financial theory and computational methods, which naturally led me to explore the intersection of finance and artificial intelligence.
 
-Second, how do we understand the gap between biological intelligence and the current machine intelligence? Is the current deep learning paradigm capable enough to build highly intelligent agents like humans, so that the differences between ANN and our brain are merely implementation details, which are caused by different computational architectures and optimization algorithms? Or, are some biological features, like ongoing plasticity and modularity, essential for next-gen machine intelligence? In that case, what can we learn from the cognitive features and neural architectures of humans to build better AI?
+At Tsinghua University, I am pursuing advanced studies in computer science while actively engaging in research that combines my financial background with cutting-edge AI technologies. My current work focuses on developing intelligent agents powered by large language models specifically designed for financial applications, as well as exploring quantitative investment strategies.
 
-Driven by these puzzles, I'm currently working at the intersection field of neuroscience and AI. 
+Through my research and project experiences, I have gained expertise in factor modeling, macroeconomic analysis, and the development of systematic trading workflows. I am passionate about leveraging AI to solve complex problems in the financial domain and contributing to the advancement of intelligent financial systems.
 

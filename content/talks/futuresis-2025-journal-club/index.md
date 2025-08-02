@@ -33,6 +33,7 @@ url_code: ''
 url_pdf: ''
 url_slides: ''
 url_video: ''
+word_count: 1072
 ---
 
 近日，在北京中关村学院举办的全院专题学习交流活动中，**信息引擎项目** 成员 **关浩祥** 同学受邀进行主题分享，面向全院师生介绍了他在 Sparse Autoencoders（SAEs）领域的探索与经验积累。

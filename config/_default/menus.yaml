@@ -13,9 +13,9 @@ main:
   - name: Value
     url: value
     weight: 40
-  - name: Research
-    url: research
-    weight: 40
+#  - name: Research
+#    url: research
+#    weight: 40
 #  - name: Events
 #    url: event
 #    weight: 40
@@ -23,7 +23,7 @@ main:
     url: publication
     weight: 50
   - name: Blogs
-    url: talks
+    url: blogs
     weight: 60
   - name: Contact
     url: contact

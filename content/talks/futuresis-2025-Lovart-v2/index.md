@@ -32,6 +32,7 @@ url_code: ''
 url_pdf: ''
 url_slides: ''
 url_video: ''
+word_count: 1366
 ---
 
 近期张小珺在播客中邀请到了 Lovart 创始人陈冕。Lovart 成为今年既 Manus 之后，又一个在全球斩获一定知名度的 Agent。不同的是，Manus 是通用 Agent，Lovart 是面向设计师使用的垂直 Agent。

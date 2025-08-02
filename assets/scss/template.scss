@@ -177,3 +177,48 @@ body {
     font-size: 0.9rem;
   }
 }
+
+// ===== 博客列表页面样式优化 =====
+.blog-posts-list {
+  // 响应式布局优化
+  @media screen and (max-width: 768px) {
+    max-width: 100% !important;
+    padding: 0 1rem;
+  }
+}
+
+.blog-post-item {
+  // 悬停效果
+  &:hover {
+    img {
+      opacity: 0.9;
+    }
+
+    h2 a {
+      color: #2962ff !important;
+    }
+  }
+
+  // 响应式布局优化
+  @media screen and (max-width: 768px) {
+    margin-bottom: 2rem !important;
+    padding-bottom: 1.5rem !important;
+
+    h2 {
+      font-size: 1.3rem !important;
+    }
+
+    img {
+      border-radius: 6px !important;
+    }
+  }
+
+  @media screen and (max-width: 480px) {
+    margin-bottom: 1.5rem !important;
+    padding-bottom: 1rem !important;
+
+    h2 {
+      font-size: 1.2rem !important;
+    }
+  }
+}

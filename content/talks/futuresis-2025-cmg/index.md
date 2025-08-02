@@ -28,6 +28,7 @@ tags:
 - Blog
 - Futuresis
 title: 信息引擎项目 | 高效洞察海量信息，助力深度内容解析
+word_count: 1968
 url_code: ''
 url_pdf: ''
 url_slides: ''

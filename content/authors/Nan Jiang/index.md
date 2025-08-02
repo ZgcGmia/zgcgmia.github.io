@@ -6,7 +6,7 @@ title: Nan Jiang
 authors:
 - Nan Jiang
 
-weight: 30
+weight: 50
 # Is this the primary user of the site?
 superuser: false
 
@@ -15,53 +15,52 @@ role: Research Assistant
 
 # Organizations/Affiliations
 organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
-- name: UCLouvain
+- name: Beihang University
   url: ""
+- name: Zhongguancun Academy
+  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
-bio: 
+bio: Master's student in Cybersecurity at Beihang University. Research interests in Blockchain Layer-2 scaling mechanisms, federated learning, and large model intelligent agents.
 
 interests:
-- Computational Neuroscience
-- Complex Systems
-- Applied Mathematics and Physics
+- Large Language Model Agents
+- Social Simulation
 
 education:
   courses:
-  - course: MS in Applied Mathematics
-    institution: Catholic University of Louvain
-    year: 2020 - 2022
-  - course: BS in Sc. Engineering
-    institution: Catholic University of Louvain
-    year: 2017 - 2020
+  - course: MS in Cybersecurity
+    institution: Beihang University
+    year: 2023 - Present
+  - course: BS in Information Security
+    institution: Beihang University
+    year: 2019 - 2023
 
 # Publications (学术成果)
-publications:
-  - title: "待补充"
-    url: ""
-    venue: ""
+# publications:
+#   - title: "待补充"
+#     url: ""
+#     venue: ""
 
 # Projects (项目经历)
-projects:
-  - title: "待补充"
-    url: ""
-    description: "待补充"
+# projects:
+#   - title: "待补充"
+#     url: ""
+#     description: "待补充"
 
 # Awards (获奖经历)
 awards:
-  - title: "待补充"
+  - title: "First-Class Academic Scholarship of Beihang University"
     year: ""
 
 # Honors (荣誉称号)
-honors:
-  - title: "table tennis"
-    year: ""
+# honors:
+#   - title: "Academic Excellence"
+#     year: ""
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- table tennis
+- Table Tennis
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
@@ -73,12 +72,12 @@ social:
 #   link: "mailto:cloosnathan@gmail.com"
 - icon: github
   icon_pack: fab
-  link: https://github.com/Yilin-Cheng23
+  link: https://github.com/jiangNhhh
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-- icon: cv
-  icon_pack: ai
-  link: files/CV_nathancloos.pdf
+# - icon: cv
+#   icon_pack: ai
+#   link: files/CV_nathancloos.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ""
@@ -89,6 +88,10 @@ user_groups:
 - Intern
 ---
 
-My research goal is to develop more integrated models of the brain, which would eventually allows us to bridge the gap between all the different approaches from which the brain can be studied. More precisely, I am currently developing a high-throughput pipeline to scale up the process of building and evaluating Recurrent Neural Network models of the brain. In the long term, I also hope that my research will be useful to better understand other complex systems and help our society to face its current challenges.
+I am a master's student majoring in Cybersecurity at Beihang University. During my master's studies, my research directions are Blockchain Layer-2 scaling mechanisms and federated learning. I have a strong interest in artificial intelligence and large models, and am currently engaged in the application development of large model intelligent agents.
 
-If somehow our goals overlap, don't hesitate to contact me!
+My academic journey began with a bachelor's degree in Information Security at Beihang University, where I developed a solid foundation in cybersecurity principles and technologies. This background has provided me with a unique perspective on the security challenges and opportunities in emerging technologies.
+
+Currently, I am exploring the intersection of blockchain technology, federated learning, and artificial intelligence. My research focuses on developing scalable and secure solutions for decentralized systems while leveraging the power of large language models to create intelligent agents for various applications.
+
+I am particularly interested in social simulation and how AI agents can model and understand complex social dynamics. This interdisciplinary approach combines my technical expertise in cybersecurity with my passion for artificial intelligence and social sciences.

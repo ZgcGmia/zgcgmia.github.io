@@ -1,5 +1,5 @@
 ---
-title: Blogs
+title: Talks
 type: talks
 
 # View.
@@ -14,4 +14,4 @@ header:
   image: ""
 ---
 
-Our blogs cover research insights, engineering practices, product thinking, and team experiences in the field of artificial intelligence and beyond.
+Academic talks and presentations by our team members at conferences, workshops, and research venues.

@@ -1,0 +1,10 @@
+# Development environment configuration
+# This file overrides settings for development mode
+
+# Server settings for development
+server:
+  port: 8000
+  host: "127.0.0.1"
+
+# Development-specific settings
+baseURL: "http://127.0.0.1:8000"

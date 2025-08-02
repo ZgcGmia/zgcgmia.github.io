@@ -32,6 +32,7 @@ url_code: ''
 url_pdf: ''
 url_slides: ''
 url_video: ''
+word_count: 1959
 ---
 
 ## 以 AI 重塑社科研究：博士生何绍斌携“智能扎根理论”框架亮相国际会议

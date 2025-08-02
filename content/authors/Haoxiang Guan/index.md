@@ -65,15 +65,15 @@ hobbies:
 
 # Social/Academic Networking
 social:
-- icon: envelope
-  icon_pack: fas
-  link: "mailto:haoxiang@example.com"
+# - icon: envelope
+#   icon_pack: fas
+#   link: "mailto:haoxiang@example.com"
 - icon: github
   icon_pack: fab
   link: "https://github.com/Jerry-Kwan"
-- icon: link
-  icon_pack: fas
-  link: "https://github.com/Jerry-Kwan"
+# - icon: link
+#   icon_pack: fas
+#   link: "https://github.com/Jerry-Kwan"
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ""

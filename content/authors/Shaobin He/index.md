@@ -6,6 +6,8 @@ title: Shaobin He
 authors:
 - Shaobin He
 
+weight: 50
+
 
 # Is this the primary user of the site?
 superuser: false
@@ -83,23 +85,23 @@ hobbies:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-- icon: link
-  icon_pack: fas
-  link: https://kozleo.github.io/
-- icon: envelope
-  icon_pack: fas
-  link: "mailto:leokoz8@mit.edu"
-- icon: google-scholar
-  icon_pack: ai
-  link: https://scholar.google.com/citations?hl=en&user=V5dtdeUAAAAJ
-- icon: github
-  icon_pack: fab
-  link: https://github.com/kozleo
-# Link to a PDF of your resume/CV from the About widget.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-- icon: cv
-  icon_pack: ai
-  link: files/KozachkovLeo_CV_0703023.pdf
+# - icon: link
+#   icon_pack: fas
+#   link: https://kozleo.github.io/
+# - icon: envelope
+#   icon_pack: fas
+#   link: "mailto:leokoz8@mit.edu"
+# - icon: google-scholar
+#   icon_pack: ai
+#   link: https://scholar.google.com/citations?hl=en&user=V5dtdeUAAAAJ
+# - icon: github
+#   icon_pack: fab
+#   link: https://github.com/kozleo
+# # Link to a PDF of your resume/CV from the About widget.
+# # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
+# - icon: cv
+#   icon_pack: ai
+#   link: files/KozachkovLeo_CV_0703023.pdf
 
 # Enter email to display Gravatar (if Gravatar enabled in Config)
 email: ""

@@ -6,12 +6,13 @@ title: Yanxi Wang
 authors:
 - Yanxi Wang
 
-weight: 20
+weight: 60
 # Is this the primary user of the site?
 superuser: false
 
 # Role/position
-role: PhD Student@Fudan
+role: PhD Student@BNU
+
 
 # Organizations/Affiliations
 organizations:
@@ -26,40 +27,48 @@ interests:
 - mathematical optimization
 
 
+
 education:
   courses:
-  - course: PhD in Statistics
-    institution: Fudan University
-    year: 2023 - 2028 (expected)
-  - course: Bachelor of Mathematics
-    institution: Hunan University
-    year: 2019 - 2023
+  - course: PhD in Artificial Intelligence
+    institution: Beijing Normal University
+    year: Present
+  - course: MS in Electronic Information
+    institution: Beijing Institute of Technology
+    year: ""
+  - course: BS in Communications Engineering
+    institution: Hainan University
+    year: ""
 
 # Publications (学术成果)
 publications:
-  - title: "待补充"
-    url: ""
-    venue: ""
+  - title: "SpheriGait: Enriching spatial representation via spherical projection for LiDAR-based gait recognition"
+    url: "https://arxiv.org/abs/2409.11869"
+    venue: "arXiv preprint arXiv:2409.11869 (2024)"
 
-# Projects (项目经历)
-projects:
-  - title: "待补充"
-    url: ""
-    description: "待补充"
+# # Projects (项目经历)
+# projects:
+#   - title: "待补充"
+#     url: ""
+#     description: "待补充"
 
 # Awards (获奖经历)
 awards:
-  - title: "待补充"
+  - title: "Provincial First Prize in 'Challenge Cup' Extracurricular Academic Works Competition"
+    year: ""
+  - title: "Second Prize in Graduate Innovation 'Core' Competition"
+    year: ""
+  - title: "Regional Second Prize in Integrated Circuit Innovation Competition"
     year: ""
 
-# Honors (荣誉称号)
-honors:
-  - title: "待补充"
-    year: ""
+# # Honors (荣誉称号)
+# honors:
+#   - title: "待补充"
+#     year: ""
 
-# Personal interests/hobbies (兴趣爱好)
-hobbies:
-- 待补充
+# # Personal interests/hobbies (兴趣爱好)
+# hobbies:
+# - 待补充
 
 
 # Social/Academic Networking
@@ -67,15 +76,15 @@ hobbies:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-- icon: envelope
-  icon_pack: fas
-  link: 'mailto:jkondic@mit.edu'
-- icon: linkedin
-  icon_pack: fab
-  link: https://www.linkedin.com/in/jovanakondic/
-- icon: google scholar
-  icon_pack: fab
-  link: https://scholar.google.com/citations?user=j10H9bEAAAAJ&hl=en
+# - icon: envelope
+#   icon_pack: fas
+#   link: 'mailto:jkondic@mit.edu'
+# - icon: linkedin
+#   icon_pack: fab
+#   link: https://www.linkedin.com/in/jovanakondic/
+# - icon: google scholar
+#   icon_pack: fab
+#   link: https://scholar.google.com/citations?user=j10H9bEAAAAJ&hl=en
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 # - icon: cv
