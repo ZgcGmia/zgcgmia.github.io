@@ -17,9 +17,9 @@ weight: 30
 role: researcher
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: ZGC
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: I am an ICoN Postdoctoral Fellow at MIT, primarily working with Guangyu Robert Yang, Mehrdad Jazayeri, and Michael Halassa. My primary interests lie at the intersection of systems neuroscience and artificial intelligence, where I use tools from deep learning and large-scale data analysis to reverse engineer neural circuits.
@@ -33,7 +33,7 @@ academic_info:
   # 详细简介（支持中英文）
   bio_extended:
     en: "He holds a Ph.D. in Computer Science from the Institute of Cross-Disciplinary Information Sciences at Tsinghua University. His research focuses on the intersection of deep learning and quantitative finance, with a particular focus on cutting-edge applications of large language model agents. He has served as president of the Tsinghua University Quantitative Investment Association, has led scientific research cooperation projects for many securities firms and fund companies, and has published many papers on the intersection of AI and finance at top international conferences on artificial intelligence."
-    zh: "清华大学交叉信息研究院计算机博士，研究聚焦于深度学习与量化金融的交叉领域，尤其关注大语言模型智能体的前沿应用，曾担任清华大学量化投资协会会长，主导负责过多家券商、基金公司的科研合作项目，在人工智能国际顶级会议上发表多篇AI+金融交叉方向论文。"
+    # zh: "清华大学交叉信息研究院计算机博士，研究聚焦于深度学习与量化金融的交叉领域，尤其关注大语言模型智能体的前沿应用，曾担任清华大学量化投资协会会长，主导负责过多家券商、基金公司的科研合作项目，在人工智能国际顶级会议上发表多篇AI+金融交叉方向论文。"
 
   # 研究活动（待补充）
   research_activities:

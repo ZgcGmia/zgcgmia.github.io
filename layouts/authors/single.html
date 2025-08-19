@@ -34,7 +34,7 @@
             {{ end }}
           </div>
           {{ if .Params.interests }}
-            <h5 class="mb-3"><i class="fas fa-search me-2 text-primary"></i>研究方向</h5>
+            <h5 class="mb-3"><i class="fas fa-search me-2 text-primary"></i>Research Interests</h5>
             <div class="d-flex flex-wrap justify-content-center">
               {{ range .Params.interests }}
                 <span class="badge bg-light text-primary border border-primary me-2 mb-2 fs-6">{{ . }}</span>
@@ -255,7 +255,7 @@
                   <i class="fas fa-file-alt me-2"></i>Publications
                 </h3>
                 <div class="card border-0 shadow-sm">
-                  <div class="card-body py-3">
+                  <div class="card-body py-2">
                     {{ range $index, $pub := .Params.publications }}
                       {{ if ne $index 0 }}<hr class="my-2">{{ end }}
                       <div class="publication-item">
@@ -286,7 +286,7 @@
                   <i class="fas fa-code me-2"></i>Projects
                 </h3>
                 <div class="card border-0 shadow-sm">
-                  <div class="card-body py-3">
+                  <div class="card-body py-2">
                     {{ range $index, $project := .Params.projects }}
                       {{ if ne $index 0 }}<hr class="my-2">{{ end }}
                       <div class="project-item">
@@ -311,7 +311,7 @@
               {{ if .Params.awards }}
               <div class="content-section-compact" id="awards">
                 <h3 class="section-title-compact">
-                  <i class="fas fa-trophy me-2"></i>获奖经历
+                  <i class="fas fa-trophy me-2"></i>Awards & Achievements
                 </h3>
                 <div class="card border-0 shadow-sm">
                   <div class="card-body py-3">
@@ -331,10 +331,10 @@
               {{ if .Params.honors }}
               <div class="content-section-compact" id="honors">
                 <h3 class="section-title-compact">
-                  <i class="fas fa-star me-2"></i>荣誉称号
+                  <i class="fas fa-star me-2"></i>Honors & Titles
                 </h3>
                 <div class="card border-0 shadow-sm">
-                  <div class="card-body py-3">
+                  <div class="card-body py-1">
                     {{ range $index, $honor := .Params.honors }}
                       {{ if ne $index 0 }}<hr class="my-2">{{ end }}
                       <div class="d-flex justify-content-between align-items-center">
@@ -351,7 +351,7 @@
               {{ if .Params.hobbies }}
               <div class="content-section-compact" id="hobbies">
                 <h3 class="section-title-compact">
-                  <i class="fas fa-heart me-2"></i>兴趣爱好
+                  <i class="fas fa-heart me-2"></i>Hobbies & Interests
                 </h3>
                 <div class="card border-0 shadow-sm">
                   <div class="card-body py-3">
@@ -487,9 +487,10 @@
 
   /* 防止标签页切换时的抖动 */
   .tab-content {
-    height: 700px !important;
+    min-height: auto !important;
+    height: auto !important;
     transition: none !important;
-    overflow-y: auto;
+    overflow-y: visible;
     overflow-x: hidden;
     position: relative;
   }
@@ -497,7 +498,7 @@
   .tab-pane {
     transition: none !important;
     animation: none !important;
-    min-height: 650px !important;
+    min-height: auto !important;
     padding: 1rem 0;
   }
 
@@ -634,7 +635,7 @@
   }
 
   .tab-content {
-    min-height: 400px;
+    min-height: auto;
   }
 
   .tab-pane {
@@ -792,7 +793,14 @@
   }
 
   .content-section-compact {
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  /* 特别减少 Publications、Projects 和 Honors 的底部间距 */
+  .student-layout #publications,
+  .student-layout #projects,
+  .student-layout #honors {
+    margin-bottom: 0.5rem;
   }
 
   .section-title-compact {
@@ -923,9 +931,33 @@
     color: #0056b3;
   }
 
-  /* 减少卡片内边距 */
+  /* 减少卡片内边距和底部留白 */
   .student-layout .card-body {
-    padding: 1rem !important;
+    padding: 0.75rem 1.5rem 0.5rem 1.5rem !important;
+  }
+
+  /* 特别优化 Publications、Projects 和 Honors 的卡片内边距 - 大幅减少 */
+  body .student-layout #publications .card-body,
+  body .student-layout #publications .card-body.py-2,
+  body .student-layout #projects .card-body,
+  body .student-layout #projects .card-body.py-2 {
+    padding: 0.5rem 1.5rem 0.25rem 1.5rem !important;
+  }
+
+  body .student-layout #honors .card-body,
+  body .student-layout #honors .card-body.py-1 {
+    padding: 0.25rem 1.5rem 0.125rem 1.5rem !important;
+  }
+
+  body .student-layout #hobbies .card-body,
+  body .student-layout #hobbies .card-body.py-1,
+  body .student-layout #interests .card-body,
+  body .student-layout #interests .card-body.py-1 {
+    padding: 0.25rem 1.5rem 0.125rem 1.5rem !important;
+  }
+
+  .student-layout .card {
+    margin-bottom: 0 !important;
   }
 
   /* 优化间距 */
@@ -935,15 +967,170 @@
 
   /* 分隔线样式 */
   .student-layout hr {
-    margin: 0.75rem 0;
-    border-color: #e9ecef;
+    margin: 1.25rem 0;
+    border-color: #f1f3f4;
+    border-width: 1px;
+    opacity: 0.8;
   }
 
   /* 徽章样式优化 */
   .student-layout .badge {
-    font-size: 0.8rem;
-    padding: 0.3rem 0.6rem;
+    font-size: 0.85rem;
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-weight: 500;
+    margin: 0.2rem;
   }
+
+  /* 进一步减少 Publications、Projects 和 Honors 内容项的间距 */
+  .student-layout .publication-item,
+  .student-layout .project-item,
+  .student-layout .honor-item {
+    padding: 0.25rem 0;
+    margin-bottom: 0;
+  }
+
+  .student-layout .publication-item:last-child,
+  .student-layout .project-item:last-child,
+  .student-layout .honor-item:last-child {
+    padding-bottom: 0;
+    margin-bottom: 0;
+  }
+
+  /* 减少分隔线的间距 - 覆盖Bootstrap的my-2类 */
+  body .student-layout #publications hr.my-2,
+  body .student-layout #projects hr.my-2,
+  body .student-layout #honors hr.my-2 {
+    margin: 0.25rem 0 !important;
+  }
+
+  /* 减少这些区块中标题和文本的间距 - 覆盖Bootstrap类 */
+  body .student-layout #publications h6.mb-1,
+  body .student-layout #projects h6.mb-1,
+  body .student-layout #honors h6.mb-1 {
+    margin-bottom: 0.25rem !important;
+    line-height: 1.4;
+  }
+
+  body .student-layout #publications p.mb-0,
+  body .student-layout #projects p.mb-0,
+  body .student-layout #honors p.mb-0 {
+    margin-bottom: 0.125rem !important;
+    line-height: 1.5;
+  }
+
+  body .student-layout #publications p:last-child,
+  body .student-layout #projects p:last-child,
+  body .student-layout #honors p:last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* 进一步压缩这些区块的整体空白 */
+  .student-layout #publications,
+  .student-layout #projects,
+  .student-layout #honors {
+    margin-bottom: 0.75rem;
+  }
+
+  .student-layout #publications .card,
+  .student-layout #projects .card,
+  .student-layout #honors .card {
+    margin-bottom: 0 !important;
+  }
+
+  /* 减少第一个和最后一个内容项的额外间距 */
+  .student-layout .publication-item:first-child,
+  .student-layout .project-item:first-child,
+  .student-layout .honor-item:first-child {
+    padding-top: 0;
+  }
+
+
+
+  /* 大幅减少内容项间距 */
+  body .student-layout .publication-item,
+  body .student-layout .project-item {
+    margin-bottom: 0.125rem !important;
+    padding: 0.125rem 0 !important;
+  }
+
+  /* 强制减少所有Bootstrap间距类 */
+  body .student-layout #publications .mb-1,
+  body .student-layout #publications .mb-2,
+  body .student-layout #publications .mb-3,
+  body .student-layout #projects .mb-1,
+  body .student-layout #projects .mb-2,
+  body .student-layout #projects .mb-3,
+  body .student-layout #honors .mb-1,
+  body .student-layout #honors .mb-2,
+  body .student-layout #honors .mb-3,
+  body .student-layout #hobbies .mb-1,
+  body .student-layout #hobbies .mb-2,
+  body .student-layout #hobbies .mb-3,
+  body .student-layout #interests .mb-1,
+  body .student-layout #interests .mb-2,
+  body .student-layout #interests .mb-3 {
+    margin-bottom: 0.125rem !important;
+  }
+
+  body .student-layout #publications .my-1,
+  body .student-layout #publications .my-2,
+  body .student-layout #publications .my-3,
+  body .student-layout #projects .my-1,
+  body .student-layout #projects .my-2,
+  body .student-layout #projects .my-3,
+  body .student-layout #honors .my-1,
+  body .student-layout #honors .my-2,
+  body .student-layout #honors .my-3,
+  body .student-layout #hobbies .my-1,
+  body .student-layout #hobbies .my-2,
+  body .student-layout #hobbies .my-3,
+  body .student-layout #interests .my-1,
+  body .student-layout #interests .my-2,
+  body .student-layout #interests .my-3 {
+    margin-top: 0.125rem !important;
+    margin-bottom: 0.125rem !important;
+  }
+
+  /* 强制减少所有段落和标题的间距 */
+  body .student-layout #publications p,
+  body .student-layout #projects p,
+  body .student-layout #honors p,
+  body .student-layout #hobbies p,
+  body .student-layout #interests p {
+    margin-bottom: 0.125rem !important;
+    line-height: 1.4 !important;
+  }
+
+  body .student-layout #publications h6,
+  body .student-layout #projects h6,
+  body .student-layout #honors h6,
+  body .student-layout #hobbies h6,
+  body .student-layout #interests h6 {
+    margin-bottom: 0.125rem !important;
+    margin-top: 0 !important;
+    line-height: 1.3 !important;
+  }
+
+  /* 强制减少卡片间距 */
+  body .student-layout #publications .card,
+  body .student-layout #projects .card,
+  body .student-layout #honors .card,
+  body .student-layout #hobbies .card,
+  body .student-layout #interests .card {
+    margin-bottom: 0.25rem !important;
+  }
+
+  /* 特别优化 Hobbies & Interests 的内容项间距 */
+  body .student-layout #hobbies .hobby-item,
+  body .student-layout #interests .interest-item,
+  body .student-layout #hobbies li,
+  body .student-layout #interests li {
+    margin-bottom: 0.125rem !important;
+    padding: 0.125rem 0 !important;
+  }
+
+
 </style>
 
 <!-- Bootstrap JavaScript for tabs functionality -->

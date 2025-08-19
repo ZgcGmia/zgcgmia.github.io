@@ -26,27 +26,26 @@ email: yanggr@mit.edu
 # People page settings
 # Allow clicking on Students and Intern profiles (true/false)
 allow_student_intern_click: true
-# phone: 888 888 88 88
+
+# Contact information
+email: contact@zgc-agi.com
+phone: +86 551 6360 0000
 address:
-  street: 43 Vassar Street
-  city: Cambridge
-  region: MA
-  postcode: '02139'
-  country: United States
-  country_code: US
+  street: 北京市海淀区大牛房二环路17号院海淀信息科技园C5栋
+  city: 北京市
+  region: 海淀区
+  postcode: '100000'
+  country: China
+  country_code: CN
 coordinates:
-  latitude: '42.36246885697715'
-  longitude: '-71.09168007125604'
-directions: Suite 4115
-#office_hours:
-#  - 'Monday 10:00 to 13:00'
-#  - 'Wednesday 09:00 to 10:00'
+  latitude: '39.9800'
+  longitude: '116.2500'
+directions: 海淀信息科技园C5栋
+office_hours:
+  - 'Monday to Friday: 9:00-17:00'
+  - 'Weekend: By appointment'
 #appointment_url: 'https://calendly.com'
 contact_links:
-#  - icon: comments
-#    icon_pack: fas
-#    name: Discuss on Forum
-#    link: 'https://discourse.gohugo.io'
 
 # Site header
 
@@ -92,6 +91,10 @@ avatar:
 publications:
   date_format: January 2006
   citation_style: apa
+  # Control whether publication titles are clickable (true/false)
+  enable_title_links: false
+  # Control whether to show PDF and other attachment buttons (true/false)
+  show_attachment_buttons: false
 projects:
   post_view: 2
   publication_view: 2

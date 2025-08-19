@@ -14,15 +14,15 @@ superuser: false
 role: PhD Student@Fudan
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: ZGC
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: I'm very interested in entrepreneurship. Welcome like-minded friends to reach out to me for communication!
 
 interests:
-- 智能体高效训练
+- Efficient training of intelligent agents
 
 education:
   courses:
@@ -41,37 +41,65 @@ publications:
     year: 2025
 
 # Projects (项目经历)
+# projects:
+#   - title: "上海市信息安全测评认证中心创新研究院实习"
+#     url: ""
+#     description: "作为主要成员之一，开发了大语言模型溯源系统、大模型内容对齐系统，并投入使用"
+#   - title: "上海星辰征途网络科技有限公司StableDiffusion实习研究员"
+#     url: ""
+#     description: "参与StableDiffusion相关研究工作"
+#   - title: "复旦大学腾飞科创计划"
+#     url: ""
+#     description: "参与复旦大学腾飞科创计划项目"
+#   - title: "复旦大学系统安全实验室天翼云供应链威胁感知项目"
+#     url: ""
+#     description: "担任学生负责人，负责天翼云供应链威胁感知项目"
 projects:
-  - title: "上海市信息安全测评认证中心创新研究院实习"
+  - title: "Internship at the Innovation Research Institute of Shanghai Information Security Evaluation and Certification Center"
     url: ""
-    description: "作为主要成员之一，开发了大语言模型溯源系统、大模型内容对齐系统，并投入使用"
-  - title: "上海星辰征途网络科技有限公司StableDiffusion实习研究员"
+    description: "As one of the main members, he developed the large language model traceability system and the large model content alignment system and put them into use."
+  - title: "Intern researcher at StableDiffusion, Shanghai Xingchen Zhengtu Network Technology Co., Ltd."
     url: ""
-    description: "参与StableDiffusion相关研究工作"
-  - title: "复旦大学腾飞科创计划"
+    description: "Participate in StableDiffusion related research"
+  - title: "Fudan University's Soaring Science and Technology Innovation Program"
     url: ""
-    description: "参与复旦大学腾飞科创计划项目"
-  - title: "复旦大学系统安全实验室天翼云供应链威胁感知项目"
+    description: "Participated in Fudan University's Tengfei Science and Technology Innovation Program"
+  - title: "Fudan University System Security Laboratory Tianyi Cloud Supply Chain Threat Perception Project"
     url: ""
-    description: "担任学生负责人，负责天翼云供应链威胁感知项目"
+    description: "Fudan University System Security Laboratory Tianyi Cloud Supply Chain Threat Perception Project"
 
 # Awards (获奖经历)
 awards:
-  - title: "创青春中国青年创新创业大赛全国银奖（队长）"
+  - title: "National Silver Award of Chuang Qingchun China Youth Innovation and Entrepreneurship Competition (Team Leader)"
     year: ""
-  - title: "创青春中国青年创新创业大赛全国铜奖（队长）"
+  - title: "National Bronze Award of Chuang Qingchun China Youth Innovation and Entrepreneurship Competition (Team Leader)"
     year: ""
-  - title: "中国国际互联网+大学生创新大赛全国铜奖（队长）"
+  - title: "China International Internet + College Student Innovation Competition National Bronze Award (Team Leader)"
     year: ""
-  - title: "花旗杯金融创新应用大赛全国二等奖"
+  - title: "Second Prize in the National Citibank Cup Financial Innovation Application Competition"
     year: ""
-  - title: "2024届复旦大学优秀毕业生"
+  - title: "Outstanding Graduates of Fudan University Class of 2024"
     year: "2024"
-  - title: "复旦大学学业奖学金"
+  - title: "Fudan University Academic Scholarship"
     year: ""
-  - title: "数学建模国赛上海市二等奖"
+  - title: "Second Prize in the National Mathematical Modeling Competition in Shanghai"
     year: ""
 
+# awards:
+#   - title: "创青春中国青年创新创业大赛全国银奖（队长）"
+#     year: ""
+#   - title: "创青春中国青年创新创业大赛全国铜奖（队长）"
+#     year: ""
+#   - title: "中国国际互联网+大学生创新大赛全国铜奖（队长）"
+#     year: ""
+#   - title: "花旗杯金融创新应用大赛全国二等奖"
+#     year: ""
+#   - title: "2024届复旦大学优秀毕业生"
+#     year: "2024"
+#   - title: "复旦大学学业奖学金"
+#     year: ""
+#   - title: "数学建模国赛上海市二等奖"
+#     year: ""
 # Honors (荣誉称号)
 # honors:
 #   - title: "待补充"
@@ -79,7 +107,7 @@ awards:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 吉他
+- Guitar
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

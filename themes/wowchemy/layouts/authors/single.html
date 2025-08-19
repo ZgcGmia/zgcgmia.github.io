@@ -51,10 +51,10 @@
       </div>
       
       <div class="col-12 col-lg-8">
-        <!-- 研究兴趣 -->
+        <!-- Research Interests -->
         {{ if .Params.interests }}
           <div class="mb-4">
-            <h3 class="mb-3"><i class="fas fa-search me-2 text-primary"></i>研究方向</h3>
+            <h3 class="mb-3"><i class="fas fa-search me-2 text-primary"></i>Research Interests</h3>
             <div class="d-flex flex-wrap">
               {{ range .Params.interests }}
                 <span class="badge bg-primary me-2 mb-2 fs-6">{{ . }}</span>
@@ -62,10 +62,10 @@
             </div>
           </div>
         {{ end }}
-        
-        <!-- 自我介绍 -->
+
+        <!-- About Me -->
         <div class="mb-4">
-          <h3 class="mb-3"><i class="fas fa-user me-2 text-primary"></i>自我介绍</h3>
+          <h3 class="mb-3"><i class="fas fa-user me-2 text-primary"></i>About Me</h3>
           <div class="card border-0 shadow-sm">
             <div class="card-body">
               {{ .Content }}
@@ -79,10 +79,10 @@
     <div class="row">
       <div class="col-12">
         
-        <!-- 教育经历 -->
+        <!-- Education -->
         {{ if .Params.education.courses }}
           <div class="mb-5">
-            <h3 class="mb-4"><i class="fas fa-graduation-cap me-2 text-primary"></i>教育经历</h3>
+            <h3 class="mb-4"><i class="fas fa-graduation-cap me-2 text-primary"></i>Education</h3>
             <div class="row">
               {{ range .Params.education.courses }}
                 <div class="col-12 col-md-6 mb-3">
@@ -104,10 +104,10 @@
           </div>
         {{ end }}
         
-        <!-- 学术成果 -->
+        <!-- Publications -->
         {{ if .Params.publications }}
           <div class="mb-5">
-            <h3 class="mb-4"><i class="fas fa-file-alt me-2 text-primary"></i>学术成果</h3>
+            <h3 class="mb-4"><i class="fas fa-file-alt me-2 text-primary"></i>Publications</h3>
             {{ range .Params.publications }}
               <div class="card border-0 shadow-sm mb-3">
                 <div class="card-body">
@@ -135,10 +135,10 @@
           </div>
         {{ end }}
         
-        <!-- 项目经历 -->
+        <!-- Projects -->
         {{ if .Params.projects }}
           <div class="mb-5">
-            <h3 class="mb-4"><i class="fas fa-project-diagram me-2 text-primary"></i>项目经历</h3>
+            <h3 class="mb-4"><i class="fas fa-project-diagram me-2 text-primary"></i>Projects</h3>
             {{ range .Params.projects }}
               <div class="card border-0 shadow-sm mb-4">
                 <div class="card-body">
@@ -163,10 +163,10 @@
           </div>
         {{ end }}
         
-        <!-- 获奖经历 -->
+        <!-- Awards & Achievements -->
         {{ if .Params.awards }}
           <div class="mb-5">
-            <h3 class="mb-4"><i class="fas fa-trophy me-2 text-primary"></i>荣誉奖项</h3>
+            <h3 class="mb-4"><i class="fas fa-trophy me-2 text-primary"></i>Awards & Achievements</h3>
             <div class="row">
               {{ range .Params.awards }}
                 <div class="col-12 col-md-6 mb-3">
@@ -182,11 +182,11 @@
             </div>
           </div>
         {{ end }}
-        
-        <!-- 兴趣爱好 -->
+
+        <!-- Hobbies & Interests -->
         {{ if .Params.hobbies }}
           <div class="mb-5">
-            <h3 class="mb-4"><i class="fas fa-heart me-2 text-primary"></i>兴趣爱好</h3>
+            <h3 class="mb-4"><i class="fas fa-heart me-2 text-primary"></i>Hobbies & Interests</h3>
             <div class="card border-0 shadow-sm">
               <div class="card-body">
                 <div class="d-flex flex-wrap">

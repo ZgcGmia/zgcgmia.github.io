@@ -14,11 +14,11 @@ superuser: false
 role: Research Assistant
 
 # Organizations/Affiliations
-organizations:
-- name: Beihang University
-  url: ""
-- name: Zhongguancun Academy
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: Beihang University
+#   url: ""
+# - name: Zhongguancun Academy
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Master's student in Cybersecurity at Beihang University. Research interests in Blockchain Layer-2 scaling mechanisms, federated learning, and large model intelligent agents.

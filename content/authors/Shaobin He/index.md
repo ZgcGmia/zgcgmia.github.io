@@ -24,8 +24,8 @@ organizations:
 bio: I am a joint PhD student at Zhongguancun Academy and Tianjin University. My main research interests lie in the application of LLM to AI for Science within the social sciences, and social simulation in policy contexts.
 
 interests:
-- 大模型智能体
-- 社会模拟
+- Large Model Agent
+- Social Simulation
 
 education:
   courses:
@@ -49,27 +49,50 @@ education:
 #     description: "待补充"
 
 # Awards (获奖经历)
+# awards:
+#   - title: "国家级大学生创新创业项目优秀结项"
+#     year: ""
+#   - title: "北京市优秀毕业论文"
+#     year: ""
+#   - title: "中央财经大学优秀毕业生"
+#     year: ""
+#   - title: "挑战杯学生课外学术论文竞赛一等奖"
+#     year: ""
+#   - title: "互联网+创新创业大赛北京市级三等奖"
+#     year: ""
+#   - title: "挑战杯大学生创业计划竞赛北京市银奖"
+#     year: ""
+#   - title: "中央财经大学优秀三好学生"
+#     year: ""
+#   - title: "天津大学优秀三好学生"
+#     year: ""
+#   - title: "中央财经大学涌金个人学术奖学金"
+#     year: ""
+#   - title: "天津大学研究生学业奖学金"
+#     year: ""
+
 awards:
-  - title: "国家级大学生创新创业项目优秀结项"
+  - title: "National College Student Innovation and Entrepreneurship Program​"
     year: ""
-  - title: "北京市优秀毕业论文"
+  - title: "Outstanding Graduation Thesis of Beijing"
     year: ""
-  - title: "中央财经大学优秀毕业生"
+  - title: "Outstanding Graduate of Central University of Finance and Economics"
     year: ""
-  - title: "挑战杯学生课外学术论文竞赛一等奖"
+  - title: "First Prize in the 'Challenge Cup' Academic Paper Competition"
     year: ""
-  - title: "互联网+创新创业大赛北京市级三等奖"
+  - title: "​​Third Prize in Beijing 'Internet Plus' Innovation and Entrepreneurship"
     year: ""
-  - title: "挑战杯大学生创业计划竞赛北京市银奖"
+  - title: "Silver Award in Beijing 'Challenge Cup' Business Plan Competition"
     year: ""
-  - title: "中央财经大学优秀三好学生"
+  - title: "Outstanding Merit Student of Central University of Finance and Economics "
     year: ""
-  - title: "天津大学优秀三好学生"
+  - title: "Outstanding Merit Student of Tianjin University"
     year: ""
-  - title: "中央财经大学涌金个人学术奖学金"
+  - title: "Yongjin Individual Academic Scholarship"
     year: ""
-  - title: "天津大学研究生学业奖学金"
+  - title: "​​Postgraduate Academic Scholarship"
     year: ""
+
 
 # Honors (荣誉称号)
 # honors:
@@ -78,7 +101,7 @@ awards:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 玩耍
+- fitness
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

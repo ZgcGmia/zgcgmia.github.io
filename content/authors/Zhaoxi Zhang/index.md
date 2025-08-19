@@ -15,11 +15,11 @@ superuser: false
 role: Research Assistant
 
 # Organizations/Affiliations
-organizations:
-- name: Peking University
-  url: ""
-- name: Zhongguancun Academy
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: Peking University
+#   url: ""
+# - name: Zhongguancun Academy
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: MPhil student at Peking University, currently taking internship at Zhongguancun Academy. Research interests in Agentic RL, Multi-modal LLMs, and VLA.

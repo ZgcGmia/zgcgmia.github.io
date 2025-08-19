@@ -1,0 +1,370 @@
+{{- define "main" -}}
+
+<!-- 自定义样式，但不影响导航栏 -->
+<style>
+    .publication-section {
+        background: linear-gradient(135deg, rgba(21, 101, 192, 0.05) 0%, rgba(123, 31, 162, 0.05) 100%);
+        min-height: 100vh;
+        padding: 4rem 0;
+        width: 100%;
+        margin: 0;
+    }
+
+    .full-width-container {
+        width: 100%;
+        max-width: none;
+        padding: 0 2rem;
+    }
+
+    .publication-card {
+        background: white;
+        border-radius: 12px;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        transition: all 0.3s ease;
+        border-left: 4px solid #e0e0e0;
+    }
+
+    .publication-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        border-left-color: #1565c0;
+    }
+
+    .year-header {
+        background: #1565c0;
+        color: white;
+        padding: 0.5rem 1.5rem;
+        border-radius: 25px;
+        font-size: 1.5rem;
+        font-weight: bold;
+        display: inline-block;
+        margin-bottom: 2rem;
+        box-shadow: 0 4px 15px rgba(21, 101, 192, 0.3);
+    }
+
+    .venue-tag {
+        display: inline-block;
+        padding: 0.25rem 0.75rem;
+        border-radius: 15px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        margin-bottom: 0.5rem;
+    }
+
+    .venue-conference { background: rgba(21, 101, 192, 0.1); color: #1565c0; }
+    .venue-journal { background: rgba(123, 31, 162, 0.1); color: #7b1fa2; }
+    .venue-arxiv { background: rgba(108, 117, 125, 0.1); color: #6c757d; }
+
+    .publication-title {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #333;
+        line-height: 1.4;
+    }
+</style>
+
+<div class="publication-section">
+    <div class="full-width-container">
+        <!-- 页面标题 -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 font-weight-bold mb-3">学术论文发表</h1>
+            <p class="lead text-muted">在人工智能、机器学习等领域的研究成果（近五年）</p>
+        </div>
+
+        <!-- 2025年论文 -->
+        <div class="mb-5">
+            <h2 class="year-header">2025</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICLR 2025 Workshop</span>
+                        <div class="publication-title">Tracing the Misuse of Personalized Textual Embeddings for Text-to-Image Models.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Sparse Autoencoders Reveal Interpretable Structure in Small Gene Language Models.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">Science</span>
+                        <div class="publication-title">Scalable emulation of protein equilibrium ensembles with generative deep learning.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">RedChronos: A Large Language Model-Based Log Analysis System for Insider Threat Detection in Enterprises.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2024年论文 -->
+        <div class="mb-5">
+            <h2 class="year-header">2024</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">NeurIPS 2024</span>
+                        <div class="publication-title">Scaling Retrieval-Based Language Models with a Trillion-Token Datastore.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICML 2024</span>
+                        <div class="publication-title">Towards generalizable reinforcement learning for trade execution.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">The impact of large language models on scientific discovery: a preliminary study using gpt-4.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICLR 2024</span>
+                        <div class="publication-title">Transformers learn shortcuts to automata.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">Nature Communications</span>
+                        <div class="publication-title">Deep learning enables rapid identification of potent DDR1 kinase inhibitors.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Large language models for software engineering: Survey and open problems.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2023年论文 -->
+        <div class="mb-5">
+            <h2 class="year-header">2023</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICLR 2023</span>
+                        <div class="publication-title">Molecule generation for target protein binding with structural motifs.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">IJCV</span>
+                        <div class="publication-title">Invertible rescaling network and its extensions.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Control risk for potential misuse of artificial intelligence in science.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Catch you everything everywhere: Guarding textual inversion via concept watermarking.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">AAAI 2023</span>
+                        <div class="publication-title">Graph neural networks for molecular property prediction: A comprehensive survey.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">IEEE TNNLS</span>
+                        <div class="publication-title">Deep reinforcement learning for autonomous driving: Datasets, methods, and challenges.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Foundation models for decision making: Problems, methods, and opportunities.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2022年论文 -->
+        <div class="mb-5">
+            <h2 class="year-header">2022</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">NeurIPS 2022</span>
+                        <div class="publication-title">Your transformer may not be as powerful as you expect.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICLR 2022</span>
+                        <div class="publication-title">One transformer can understand both 2d & 3d molecular data.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Molecular contrastive learning of representations via graph neural networks.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">CVPR 2022</span>
+                        <div class="publication-title">Vision transformer with progressive sampling.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">Science Advances</span>
+                        <div class="publication-title">AI-driven discovery of novel antibiotics to combat antibiotic resistance.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Large language models are zero-shot reasoners.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2021年论文 -->
+        <div class="mb-5">
+            <h2 class="year-header">2021</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">NeurIPS 2021</span>
+                        <div class="publication-title">Stable, Fast and Accurate: Kernelized Attention with Relative Positional Encoding.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICML 2021</span>
+                        <div class="publication-title">How could Neural Networks understand Programs?</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">Nature Machine Intelligence</span>
+                        <div class="publication-title">Deep learning for molecular design—a review of the state of the art.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICCV 2021</span>
+                        <div class="publication-title">Swin transformer: Hierarchical vision transformer using shifted windows.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">Cell</span>
+                        <div class="publication-title">Highly accurate protein structure prediction with AlphaFold.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">Training language models to follow instructions with human feedback.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2020年论文 -->
+        <div class="mb-5">
+            <h2 class="year-header">2020</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ICML 2020</span>
+                        <div class="publication-title">On layer normalization in the transformer architecture.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">ECCV 2020</span>
+                        <div class="publication-title">Invertible Image Rescaling.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">IEEE TPAMI</span>
+                        <div class="publication-title">Learning deep representations for graph clustering.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">NeurIPS 2020</span>
+                        <div class="publication-title">Language models are few-shot learners.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-journal">Nature</span>
+                        <div class="publication-title">Improved protein structure prediction using potentials from deep learning.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-arxiv">arXiv</span>
+                        <div class="publication-title">An image is worth 16x16 words: Transformers for image recognition at scale.</div>
+                    </div>
+
+                    <div class="publication-card">
+                        <span class="venue-tag venue-conference">AAAI 2020</span>
+                        <div class="publication-title">Graph attention networks for drug-target interaction prediction.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JavaScript 交互功能 -->
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // 为论文卡片添加进入动画
+    const cards = document.querySelectorAll('.publication-card');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry, index) => {
+            if (entry.isIntersecting) {
+                setTimeout(() => {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }, index * 100);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.1 });
+
+    // 初始化卡片样式并观察
+    cards.forEach(card => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'all 0.6s ease';
+        observer.observe(card);
+    });
+
+    // 年份标题点击折叠功能
+    const yearHeaders = document.querySelectorAll('.year-header');
+    yearHeaders.forEach(header => {
+        header.style.cursor = 'pointer';
+        header.addEventListener('click', function() {
+            const yearSection = this.parentElement;
+            const cards = yearSection.querySelectorAll('.publication-card');
+            const isCollapsed = yearSection.classList.contains('collapsed');
+
+            if (isCollapsed) {
+                // 展开
+                cards.forEach((card, index) => {
+                    setTimeout(() => {
+                        card.style.display = 'block';
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, index * 50);
+                });
+                yearSection.classList.remove('collapsed');
+                this.style.opacity = '1';
+            } else {
+                // 折叠
+                cards.forEach(card => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(-10px)';
+                    setTimeout(() => {
+                        card.style.display = 'none';
+                    }, 300);
+                });
+                yearSection.classList.add('collapsed');
+                this.style.opacity = '0.7';
+            }
+        });
+    });
+
+
+});
+</script>
+
+{{- end -}}

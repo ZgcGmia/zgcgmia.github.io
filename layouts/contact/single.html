@@ -1,0 +1,271 @@
+{{- define "main" -}}
+
+<!-- 添加自定义样式 -->
+<style>
+    /* 页面整体样式 */
+    .contact-page {
+        background: #f8f9fa;
+        min-height: 100vh;
+    }
+
+    /* 联系卡片样式 */
+    .contact-card {
+        transition: all 0.3s ease;
+        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        border-radius: 1.5rem;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08), 0 4px 16px rgba(0, 0, 0, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        padding: 2.5rem;
+        backdrop-filter: blur(10px);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .contact-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #165DFF, #36CFC9, #8b5cf6);
+        border-radius: 1.5rem 1.5rem 0 0;
+    }
+
+    .contact-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(22, 93, 255, 0.15), 0 8px 16px rgba(22, 93, 255, 0.1);
+    }
+
+    /* 背景图案 */
+    .bg-pattern {
+        background-image:
+            radial-gradient(circle at 25% 25%, rgba(22, 93, 255, 0.08) 0%, transparent 25%),
+            radial-gradient(circle at 75% 75%, rgba(54, 207, 201, 0.08) 0%, transparent 25%);
+        background-size: 100% 100%;
+        background-repeat: no-repeat;
+    }
+
+    /* 文字阴影 */
+    .text-shadow {
+        text-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    /* 联系图标 */
+    .contact-icon {
+        width: 4.5rem;
+        height: 4.5rem;
+        background: linear-gradient(135deg, rgba(22, 93, 255, 0.1), rgba(54, 207, 201, 0.1));
+        border-radius: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #165DFF;
+        font-size: 1.75rem;
+        margin-bottom: 1.5rem;
+        box-shadow: 0 4px 12px rgba(22, 93, 255, 0.15);
+    }
+
+    /* 联系表单 */
+    .contact-form {
+        background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+        padding: 3rem;
+        border-radius: 1.5rem;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1), 0 6px 20px rgba(0, 0, 0, 0.05);
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        max-width: 48rem;
+        margin: 0 auto;
+        margin-top: 4rem;
+        backdrop-filter: blur(10px);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .contact-form::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #165DFF, #36CFC9);
+        border-radius: 1.5rem 1.5rem 0 0;
+    }
+
+    /* 表单输入框 */
+    .form-input {
+        width: 100%;
+        padding: 1rem 1.25rem;
+        border-radius: 0.75rem;
+        border: 2px solid rgba(229, 231, 235, 0.8);
+        outline: none;
+        transition: all 0.3s ease;
+        background: rgba(255, 255, 255, 0.9);
+        font-size: 1rem;
+        color: #2c3e50;
+    }
+
+    .form-input:focus {
+        border-color: #165DFF;
+        box-shadow: 0 0 0 4px rgba(22, 93, 255, 0.1);
+        background: white;
+    }
+
+    /* 主要按钮 */
+    .btn-primary {
+        width: 100%;
+        background: linear-gradient(135deg, #165DFF, #36CFC9);
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 0.75rem;
+        border: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 16px rgba(22, 93, 255, 0.3);
+    }
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(22, 93, 255, 0.4);
+        background: linear-gradient(135deg, #1450e6, #2eb8b2);
+    }
+
+    /* 标题样式 */
+    .contact-title {
+        color: #2c3e50 !important;
+        font-weight: 700 !important;
+        margin-bottom: 1rem !important;
+    }
+
+    /* 邮箱链接样式 */
+    .contact-email {
+        color: #165DFF !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+        transition: color 0.2s ease !important;
+    }
+
+    .contact-email:hover {
+        color: #1450e6 !important;
+    }
+
+    /* 描述文字样式 */
+    .contact-description {
+        color: #5a6c7d !important;
+        line-height: 1.6 !important;
+    }
+
+    /* 表单标签样式 */
+    .form-label {
+        color: #2c3e50 !important;
+        font-weight: 600 !important;
+        margin-bottom: 0.5rem !important;
+        display: block !important;
+    }
+</style>
+<!-- 页面容器 -->
+<div class="contact-page">
+    <!-- 头部区域 -->
+    <header style="padding: 6rem 0 4rem 0; background: linear-gradient(135deg, rgba(22, 93, 255, 0.06) 0%, rgba(54, 207, 201, 0.06) 100%);" class="bg-pattern">
+        
+            <p style="color: #5a6c7d; max-width: 45rem; margin: 0 auto; font-size: 1.25rem; line-height: 1.7; font-weight: 400;">
+                我们期待与您的交流与合作。无论您是想了解我们的研究成果、探讨技术合作，还是寻求学术交流机会，我们都欢迎您的联系。
+            </p>
+      
+    </header>
+
+<!-- 联系信息区域 -->
+<section style="padding: 4rem 0;">
+    <div class="container" style="max-width: 1200px; margin: 0 auto; padding: 0 0rem;">
+        <!-- 三列布局 -->
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+            <!-- 邮箱联系 -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">邮箱联系</h3>
+                <a href="mailto:contact@zgc-agi.com" style="color: #165DFF; text-decoration: none; font-size: 1.125rem; margin-bottom: 0.75rem; display: block; transition: color 0.2s;">
+                    contact@zgc-agi.com
+                </a>
+                <p style="color: #6c757d;">我们通常在24小时内回复邮件</p>
+            </div>
+
+            <!-- 访问地址 -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">访问地址</h3>
+                <p style="color: #6c757d; line-height: 1.6;">
+                    北京市海淀区大牛房二环路17号院<br>
+                    海淀信息科技园C5栋<br>
+                    北京市 海淀区
+                </p>
+            </div>
+
+            <!-- 工作时间 -->
+            <div class="contact-card">
+                <div class="contact-icon">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3 style="font-size: 1.25rem; font-weight: bold; margin-bottom: 1rem;">工作时间</h3>
+                <p style="color: #6c757d; line-height: 1.6;">
+                    Monday to Friday: 9:00-17:00<br>
+                    Weekend: By appointment<br>
+                    时区: 北京时间 (UTC+8)
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- JavaScript -->
+<script>
+    // 元素进入视口时的动画
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    // 为联系卡片添加动画效果
+    document.querySelectorAll('.contact-card').forEach((card, index) => {
+        card.style.opacity = '0';
+        card.style.transform = 'translateY(20px)';
+        card.style.transition = 'all 0.7s ease';
+        // 错开动画时间，营造层次感
+        setTimeout(() => {
+            observer.observe(card);
+        }, index * 150);
+    });
+
+    // 为表单添加动画效果
+    const formElement = document.querySelector('.contact-form');
+    if (formElement) {
+        formElement.style.opacity = '0';
+        formElement.style.transform = 'translateY(20px)';
+        formElement.style.transition = 'all 1s ease';
+
+        // 延迟观察表单，确保卡片动画完成后再显示
+        setTimeout(() => {
+            observer.observe(formElement);
+        }, 500);
+    }
+</script>
+
+{{- end -}}

@@ -1,0 +1,58 @@
+{{ $has_attachments := partial "functions/has_attachments" . }}
+
+<div class="pub-list-item" style="margin-bottom: 1.5rem; padding: 0;">
+  {{/* 移除图标，使列表更简洁 */}}
+
+  {{/* APA Style */}}
+  {{ if eq (site.Params.publications.citation_style | default "apa") "apa" }}
+
+  <span class="article-metadata li-cite-author">
+    {{ partial "page_metadata_authors" . }}
+  </span>
+  ({{- .Date.Format "2006" -}}).
+  {{/* Check if title links are enabled */}}
+  {{ if site.Params.publications.enable_title_links | default true }}
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>.
+  {{ else }}
+    <span class="publication-title">{{ .Title }}</span>.
+  {{ end }}
+  {{ if .Params.publication_short }}
+  {{- .Params.publication_short | markdownify -}}.
+  {{ else if .Params.publication }}
+  {{- .Params.publication | markdownify -}}.
+  {{ end }}
+  {{/* 根据配置决定是否显示PDF按钮 */}}
+  {{ if and $has_attachments (site.Params.publications.show_attachment_buttons | default false) }}
+  <div class="btn-links" style="margin-top: 0.5rem;">
+    {{ partial "page_links" (dict "page" . "is_list" 1) }}
+  </div>
+  {{ end }}
+
+  {{/* MLA Style */}}
+  {{ else }}
+
+  <span class="article-metadata li-cite-author">
+    {{ partial "page_metadata_authors" . }}.
+  </span>
+  {{/* Check if title links are enabled */}}
+  {{ if site.Params.publications.enable_title_links | default true }}
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>.
+  {{ else }}
+    <span class="publication-title">{{ .Title }}</span>.
+  {{ end }}
+  {{ if .Params.publication_short }}
+  {{- .Params.publication_short | markdownify -}},
+  {{ else if .Params.publication }}
+  {{- .Params.publication | markdownify -}},
+  {{ end }}
+  {{- .Date.Format "2006" -}}.
+  {{/* 根据配置决定是否显示PDF按钮 */}}
+  {{ if and $has_attachments (site.Params.publications.show_attachment_buttons | default false) }}
+  <div class="btn-links" style="margin-top: 0.5rem;">
+    {{ partial "page_links" (dict "page" . "is_list" 1) }}
+  </div>
+  {{ end }}
+
+  {{ end }}
+
+</div>

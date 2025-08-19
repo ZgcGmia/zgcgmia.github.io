@@ -19,9 +19,9 @@ weight: 40
 role: researcher
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: ZGC
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: Yu Shi is currently a researcher at Zhongguancun Academy. His research focuses on multimodal scientific foundation models and high-performance machine learning systems.
@@ -35,7 +35,7 @@ academic_info:
   # 详细简介（支持中英文）
   bio_extended:
     en: "Yu Shi is currently a researcher at Zhongguancun Academy. His research focuses on multimodal scientific foundation models and high-performance machine learning systems. He specializes in joint pretraining of machine learning force fields and structure generation, and multimodal integration with large language models. Additionally, he has long been dedicated to addressing performance bottlenecks in machine learning systems, including low-precision and distributed training strategies, as well as GPU operator design. His work has been published in top-tier machine learning conferences and natural science journals. He has also delivered lectures on Advanced Machine Learning at institutions such as the Institute of Computing Technology, Chinese Academy of Sciences (ICT-CAS), and Tsinghua University. Moreover, he is a long-term contributor to open-source machine learning tools like LightGBM."
-    zh: "施宇目前是中关村学院的研究员。研究方向包括多模态科学智能大模型以及高性能机器学习系统。关注分子结构生成以及机器学习力场的联合预训练，以及与大语言模型的多模态融合。同时长期致力于解决机器学习中的系统性能瓶颈，包括低精度和分布式训练策略，以及GPU算子设计。多项研究成果发表在机器学习顶级会议以及自然科学期刊。曾多次在中科院计算所以及清华大学讲授《高等机器学习》的部分内容。也是LightGBM等多个开源机器学习工具的长期社区贡献者。"
+    # zh: "施宇目前是中关村学院的研究员。研究方向包括多模态科学智能大模型以及高性能机器学习系统。关注分子结构生成以及机器学习力场的联合预训练，以及与大语言模型的多模态融合。同时长期致力于解决机器学习中的系统性能瓶颈，包括低精度和分布式训练策略，以及GPU算子设计。多项研究成果发表在机器学习顶级会议以及自然科学期刊。曾多次在中科院计算所以及清华大学讲授《高等机器学习》的部分内容。也是LightGBM等多个开源机器学习工具的长期社区贡献者。"
 
   # 研究活动（待补充）
   research_activities:

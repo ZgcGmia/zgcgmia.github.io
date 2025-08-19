@@ -14,9 +14,9 @@ superuser: false
 role: PhD Student@Fudan
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: ZGC
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests include affective neuroscience and human-AI interaction.
@@ -43,28 +43,53 @@ education:
 
 # Projects (项目经历)
 projects:
-  - title: "大语言模型长上下文工程算法设计"
+  - title: "Design of long-context engineering algorithms for large language models"
     url: ""
-    description: "构建复杂任务数据集并设计自动上下文管理算法，提升模型在多模态长序列场景下的推理能力。（进行中）"
-  - title: "数据驱动的大规模优化问题理论与算法研究"
+    description: "Build complex task datasets and design automatic context management algorithms to improve the model's reasoning ability in multimodal long sequence scenarios. (In progress)"
+  - title: "Research on the theory and algorithms of data-driven large-scale optimization problems"
     url: ""
-    description: "数据驱动的大规模优化问题理论、应用及其求解算法的设计、开发与分析，已完成改进半光滑牛顿法提高非线性半定规划求解效率研究"
-  - title: "随机脉冲微分方程的现代非线性方法研究"
+    description: "The theory, application and design, development and analysis of data-driven large-scale optimization problems and their solution algorithms. Research on improving the semi-smooth Newton method to improve the efficiency of solving nonlinear semi-definite programming has been completed."
+  - title: "Research on Modern Nonlinear Methods for Stochastic Impulsive Differential Equations"
     url: ""
-    description: "现代非线性方法研究随机脉冲微分方程的存在性理论、周期问题及在金融等领域相关应用，利用拓扑度与迭合度理论，证明了二阶非线性随机脉冲微分方程周期解的存在性、有界性与边界值性质。"
+    description: "Modern nonlinear methods are used to study the existence theory, periodic problems and related applications in finance and other fields of random impulse differential equations. Using the theory of topological degree and superposition degree, the existence, boundedness and boundary value properties of periodic solutions of second-order nonlinear random impulse differential equations are proved."
+  
+
+# projects:
+#   - title: "大语言模型长上下文工程算法设计"
+#     url: ""
+#     description: "构建复杂任务数据集并设计自动上下文管理算法，提升模型在多模态长序列场景下的推理能力。（进行中）"
+#   - title: "数据驱动的大规模优化问题理论与算法研究"
+#     url: ""
+#     description: "数据驱动的大规模优化问题理论、应用及其求解算法的设计、开发与分析，已完成改进半光滑牛顿法提高非线性半定规划求解效率研究"
+#   - title: "随机脉冲微分方程的现代非线性方法研究"
+#     url: ""
+#     description: "现代非线性方法研究随机脉冲微分方程的存在性理论、周期问题及在金融等领域相关应用，利用拓扑度与迭合度理论，证明了二阶非线性随机脉冲微分方程周期解的存在性、有界性与边界值性质。"
 
 # Awards (获奖经历)
 awards:
-  - title: "全国大学生数学建模竞赛多届国家一等奖、国家二等奖，教育部大学生在线全国优秀论文奖（全国前0.024%）"
+  - title: "Won multiple first and second prizes in the National Undergraduate Mathematical Modeling Competition, and received the Ministry of Education's National Outstanding Online Paper Award for Undergraduates (top 0.024% nationwide)"
     year: ""
-  - title: "华为杯第二十届中国研究生数学建模竞赛国家二等奖"
+  - title: "Won multiple first and second prizes in the National Undergraduate Mathematical Modeling Competition, and received the Ministry of Education's National Outstanding Online Paper Award for Undergraduates (top 0.024% nationwide)"
     year: ""
-  - title: "挑战杯全国大学生课外学术科技作品竞赛省级银奖"
+  - title: "Provincial Silver Award in the Challenge Cup National College Students' Extracurricular Academic and Scientific Works Competition"
     year: ""
-  - title: "全国大学生电子商务竞赛省级金奖"
+  - title: "Provincial Gold Award in the National College Students' E-Commerce Competition"
     year: ""
-  - title: "全国宝钢优秀学生奖"
+  - title: "National Baosteel Outstanding Student Award"
     year: "2022"
+
+
+# awards:
+#   - title: "全国大学生数学建模竞赛多届国家一等奖、国家二等奖，教育部大学生在线全国优秀论文奖（全国前0.024%）"
+#     year: ""
+#   - title: "华为杯第二十届中国研究生数学建模竞赛国家二等奖"
+#     year: ""
+#   - title: "挑战杯全国大学生课外学术科技作品竞赛省级银奖"
+#     year: ""
+#   - title: "全国大学生电子商务竞赛省级金奖"
+#     year: ""
+#   - title: "全国宝钢优秀学生奖"
+#     year: "2022"
 
 # Honors (荣誉称号)
 # honors:
@@ -73,7 +98,7 @@ awards:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 乒乓球
+- table tennis
 
 
 # Social/Academic Networking

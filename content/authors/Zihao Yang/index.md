@@ -14,16 +14,16 @@ superuser: false
 role: Research Assistant
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: ZGC
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: I'm currently an undergraduate student major in computer science at the Chinese University of Hong Kong, interning at Zhongguancun Institute of Artificial Intelligence.
 
 interests:
-- 大模型
-- 计算机视觉
+- Large Language Model
+- Computer Vision
 
 education:
   courses:
@@ -57,7 +57,7 @@ awards:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 篮球
+- basketball
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

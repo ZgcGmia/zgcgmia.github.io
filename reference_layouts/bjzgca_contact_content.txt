@@ -1,0 +1,74 @@
+# 北京中关村学院联系页面内容结构
+
+## 原始内容 (从web-fetch获取)
+
+微信二维码图片: https://www.bjzgca.edu.cn/adminapi/public/uploads/2025-07-23/20250723231033_wxcode.jpg
+
+Logo: https://www.bjzgca.edu.cn/adminapi/public/default/logo.png
+
+## 导航结构
+走进学院
+- 关于学院 (/about)
+- 组织架构 (/organize)
+- 师资队伍 (/teachers)
+- 院长寄语 (/deanmessage)
+
+学院资讯
+- 新闻资讯 (/news#news)
+- 视频动态 (/news#video)
+- 学院动态 (/news#info)
+- 采购公告 (/news#purchase)
+
+学生培养
+- 招生信息 (/admissions)
+- 学院课程 (/course)
+- 学院日历 (/course-calendar)
+
+其他页面
+- 招贤纳士 (/careers)
+- 联系我们 (/contact)
+
+## 联系表单字段
+- 姓名* (必填)
+- 电话* (必填)
+- 邮箱* (必填)
+- 留言 (可选)
+- 提交按钮
+
+## 联系信息
+工作时间：周一至周五，上午：8：00-12：00，下午1：00-5：00
+地址：北京市海淀区大牛房二环路17号院海淀信息科技园C5栋
+邮箱：zb@bjzgca.edu.cn
+电话：010-82821011
+
+## 社交媒体链接
+- 微信 (二维码)
+- 领英: https://www.linkedin.com/company/zgca?trk=public_post_feed-actor-image
+- 知乎: https://www.zhihu.com/org/bei-jing-zhong-guan-cun-xue-yuan-29
+- 小红书: https://www.xiaohongshu.com/user/profile/5bebb72379896c00014f3295
+
+## 品牌标语
+"超越前沿，以达繁星。"
+"Go, Glow"
+
+## 社交媒体图标资源
+- 微信: https://www.bjzgca.edu.cn/adminapi/public/uploads/2025-07-23/20250723233939_Vector1.png
+- 领英: https://www.bjzgca.edu.cn/adminapi/public/uploads/2025-07-23/20250723234204_Vector4.png
+- 知乎: https://www.bjzgca.edu.cn/adminapi/public/uploads/2025-07-23/20250723234204_Vector3.png
+- 小红书: https://www.bjzgca.edu.cn/adminapi/public/uploads/2025-07-23/20250723234543_Vector2.png
+
+## 底部Logo
+白色版本Logo: https://www.bjzgca.edu.cn/adminapi/public/default/logoWhite.png
+
+## 版权信息
+© 2025 北京中关村学院 All Rights Reserved.
+京ICP备2025105599号 (http://beian.miit.gov.cn/)
+京公网安备11010802045902号 (https://beian.mps.gov.cn/#/query/webSearch?code=11010802045902)
+
+## 页面特点总结
+1. 双语支持 (中/EN)
+2. 清晰的信息架构
+3. 多种联系方式整合
+4. 社交媒体全覆盖
+5. 专业的品牌形象
+6. 完整的法律信息

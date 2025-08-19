@@ -16,11 +16,11 @@ superuser: false
 role: Research Assistant
 
 # Organizations/Affiliations
-organizations:
-- name: Tsinghua University
-  url: ""
-- name: Zhongguancun Academy
-  url: ""
+# organizations:
+# - name: Tsinghua University
+#   url: ""
+# - name: Zhongguancun Academy
+#   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 bio: Master's student in Computer Science and Technology at Tsinghua University, interning at Zhongguancun Academy. Research interests in quantitative investing and building intelligent agents with LLMs for the financial domain.

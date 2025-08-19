@@ -21,7 +21,7 @@ organizations:
   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
-bio: "中国科学技术大学网络空间安全学院在读博士生，研究方向为人工智能驱动的科学研究（AI for Science）和人工智能安全，本科毕业于中国科学技术大学计算机学院。他曾参加过人工智能模型和隐私、安全和版权保护等相关的研究。"
+# bio: "中国科学技术大学网络空间安全学院在读博士生，研究方向为人工智能驱动的科学研究（AI for Science）和人工智能安全，本科毕业于中国科学技术大学计算机学院。他曾参加过人工智能模型和隐私、安全和版权保护等相关的研究。"
 
 interests:
 - Large Model
@@ -33,7 +33,7 @@ academic_info:
   # 详细简介（支持中英文）
   bio_extended:
     en: "PhD candidate at the School of Cyberspace Security, University of Science and Technology of China. His research interests are AI for Science and AI security. He graduated from the School of Computer Science, University of Science and Technology of China. He has participated in research related to AI models and privacy, security, and copyright protection. Related work: https://scholar.google.com/citations?user=Ep5qE5QAAAAJ"
-    zh: "中国科学技术大学网络空间安全学院在读博士生，研究方向为人工智能驱动的科学研究（AI for Science）和人工智能安全，本科毕业于中国科学技术大学计算机学院。他曾参加过人工智能模型和隐私、安全和版权保护等相关的研究。相关工作：https://scholar.google.com/citations?user=Ep5qE5QAAAAJ"
+    # zh: "中国科学技术大学网络空间安全学院在读博士生，研究方向为人工智能驱动的科学研究（AI for Science）和人工智能安全，本科毕业于中国科学技术大学计算机学院。他曾参加过人工智能模型和隐私、安全和版权保护等相关的研究。相关工作：https://scholar.google.com/citations?user=Ep5qE5QAAAAJ"
 
   # 研究活动（待补充）
   research_activities:

@@ -14,9 +14,9 @@ superuser: false
 role: PhD Student@UCAS
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: ZGC
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: I am a joint Ph.D. student at Zhongguancun Academy and the AMSS, CAS. My research interests include generative artificial intelligence and reinforcement learning.
@@ -50,7 +50,7 @@ publications:
 
 # Awards (获奖经历)
 awards:
-  - title: "中国科学院大学学业奖学金"
+  - title: "University of Chinese Academy of Sciences Academic Scholarship"
     year: "2024"
 
 # # Honors (荣誉称号)
@@ -60,9 +60,9 @@ awards:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 健身
-- 打游戏
-- 围棋
+- fitness
+- Playing games
+- Go
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

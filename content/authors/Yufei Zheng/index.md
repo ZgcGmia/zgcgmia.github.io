@@ -15,15 +15,15 @@ superuser: false
 role: Research Assistant
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: ""
+# organizations:
+# - name: ZGC
+#   url: ""
 
 # Short bio (displayed in user profile at end of posts)
 bio: I am a master's student at the University of Science and Technology of China, currently pursuing an internship at Zhongguancun Academy.
 
 interests:
-- 大模型智能体
+- Large Model Agent
 
 education:
   courses:
@@ -47,7 +47,7 @@ education:
 
 # Awards (获奖经历)
 awards:
-  - title: "中国科学技术大学优秀学生奖学金金奖"
+  - title: "University of Science and Technology of China Outstanding Student Scholarship Gold Award"
     year: "2019.10"
 
 # Honors (荣誉称号)
@@ -57,7 +57,7 @@ awards:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 看书
+- Reading
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

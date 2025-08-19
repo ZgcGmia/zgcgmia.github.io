@@ -23,8 +23,8 @@ organizations:
 bio: I am a sophomore at XJTLU, currently interning at the Zhongguancun Institute of Artificial Intelligence in Beijing, interested in AI for Science and data statistics.
 
 interests:
-- 科学智能
-- 多模态大模型
+- Scientific Intelligence
+- Multimodal large model
 
 education:
   courses:
@@ -56,7 +56,7 @@ education:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 篮球
+- basketball
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

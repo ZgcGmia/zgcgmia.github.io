@@ -1,0 +1,310 @@
+{{/* Values Widget */}}
+{{ $page := .page }}
+{{ $hash_id := .hash_id }}
+
+{{/* Get widget data */}}
+{{ $data := $page.Params }}
+{{ $title := $data.title | default "我们的核心理念" }}
+{{ $subtitle := $data.subtitle | default "这些价值观塑造了我们的思维方式、工作方法和团队文化，指引我们在快速变化的世界中不断前进" }}
+{{ $values := $data.values | default slice }}
+
+<section id="{{ $hash_id }}" class="home-section wg-values">
+  <div class="container">
+    <!-- 头部区域 -->
+    <div class="values-header text-center mb-5">
+      <h1 class="values-title">{{ $title | markdownify }}</h1>
+      <p class="values-subtitle">{{ $subtitle | markdownify }}</p>
+      <div class="values-divider"></div>
+    </div>
+
+    <!-- 核心理念卡片 -->
+    <div class="values-grid">
+      {{ range $index, $value := $values }}
+      <div class="value-card" data-aos="fade-up" data-aos-delay="{{ mul $index 100 }}">
+        <div class="value-icon">
+          <i class="{{ $value.icon | default "fas fa-lightbulb" }}"></i>
+        </div>
+        <h3 class="value-title">{{ $value.name | markdownify }}</h3>
+        <p class="value-description">{{ $value.description | markdownify }}</p>
+      </div>
+      {{ end }}
+    </div>
+
+    <!-- 底部说明区域 -->
+    {{ if $data.footer_text }}
+    <div class="values-footer text-center mt-5">
+      <div class="values-footer-content">
+        <h2 class="values-footer-title">{{ $data.footer_title | default "这些理念不仅是我们的信条，更是我们日常工作的指南" }}</h2>
+        <p class="values-footer-text">{{ $data.footer_text | markdownify }}</p>
+      </div>
+      
+      <!-- 装饰图形 -->
+      <div class="values-decoration">
+        <div class="decoration-circle decoration-1"></div>
+        <div class="decoration-circle decoration-2"></div>
+        <div class="decoration-circle decoration-3"></div>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+</section>
+
+<style>
+/* Values Widget Styles - Notebook Theme */
+.wg-values {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.values-header {
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.values-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  color: #3a3a3a;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.values-subtitle {
+  font-size: 1.125rem;
+  color: #606060;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.values-divider {
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(135deg, #606060 0%, #dedede 100%);
+  margin: 0 auto;
+  border-radius: 2px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.value-card {
+  background: white;
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  position: relative;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.6s ease forwards;
+}
+
+.value-card:nth-child(1) { animation-delay: 0.1s; }
+.value-card:nth-child(2) { animation-delay: 0.2s; }
+.value-card:nth-child(3) { animation-delay: 0.3s; }
+
+.value-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, #606060 0%, #f3eac8 100%);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.value-card:hover::before {
+  transform: scaleX(1);
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.value-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #606060 0%, #dedede 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(96, 96, 96, 0.3);
+}
+
+.value-card:hover .value-icon {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 12px 35px rgba(96, 96, 96, 0.4);
+}
+
+.value-icon i {
+  font-size: 2rem;
+  color: white;
+}
+
+.value-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3a3a3a;
+  margin-bottom: 1rem;
+  line-height: 1.3;
+}
+
+.value-description {
+  color: #606060;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.values-footer {
+  margin-top: 5rem;
+  position: relative;
+}
+
+.values-footer-content {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.values-footer-title {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #3a3a3a;
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+.values-footer-text {
+  font-size: 1.125rem;
+  color: #606060;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.values-decoration {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.decoration-circle {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.1;
+}
+
+.decoration-1 {
+  width: 200px;
+  height: 200px;
+  background: #606060;
+  top: 10%;
+  right: 10%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.decoration-2 {
+  width: 300px;
+  height: 300px;
+  background: #f3eac8;
+  bottom: 20%;
+  right: 30%;
+  animation: float 6s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+.decoration-3 {
+  width: 100px;
+  height: 100px;
+  background: #606060;
+  top: 30%;
+  right: 40%;
+  animation: float 6s ease-in-out infinite;
+  animation-delay: 4s;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .wg-values {
+    padding: 3rem 0;
+  }
+  
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .value-card {
+    padding: 2rem 1.5rem;
+  }
+  
+  .value-icon {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .value-icon i {
+    font-size: 1.5rem;
+  }
+  
+  .value-title {
+    font-size: 1.25rem;
+  }
+  
+  .values-footer {
+    margin-top: 3rem;
+  }
+  
+  .decoration-1,
+  .decoration-2,
+  .decoration-3 {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .values-header {
+    margin-bottom: 3rem;
+  }
+  
+  .values-subtitle {
+    font-size: 1rem;
+  }
+}
+</style>

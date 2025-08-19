@@ -17,7 +17,7 @@ academic_info:
   # 详细简介（支持中英文）
   bio_extended:
     en: "Dr. Shuxin Zheng graduated from the MSRA-USTC Joint PhD Program. He currently serves as the Deputy Director of Zhongguancun Institute of Artificial Intelligence, Director of the Strategic Planning Office at the Beijing Zhongguancun Academy, Enterprise Mentor at Chinese Academy of Sciences, and Associate Editor of \"AI for Science\" journal. Previously, he was a Principal Researcher at Microsoft Research and Head of Microsoft Scientific Foundation Models. He has won multiple world championships in artificial intelligence and trained the largest scientific foundation model to date. Dr. Zheng has published over 20 first-author and corresponding-author papers in Nature subsidiary journals and top international AI conferences, with more than 5,000 citations. He serves as a visiting lecturer at Tsinghua University, Chinese Academy of Sciences, and Microsoft AI Academy, where he has long taught courses such as \"Fundamentals of Machine Learning Methods and Applications\" and \"Advanced Machine Learning.\""
-    zh: "郑书新博士，毕业于微软亚研院-中科大联合培养PhD项目，现任中关村人工智能研究院副院长，北京中关村学院战略规划办公室主任，中科院企业导师，《AI for Science》期刊副主编。前微软研究院首席研究员，微软科学基础模型负责人，多项人工智能世界冠军，训练了迄今最大的科学大模型。郑书新博士在《自然》大子刊及顶级国际人工智能会议发表一作和通讯论文20余篇，学术引用超过5000次。郑书新博士在清华大学、中科院和微软人工智能学院等担任客座讲师，长期讲授《机器学习方法与应用基础》和《高等机器学习》等课程。"
+    # zh: "郑书新博士，毕业于微软亚研院-中科大联合培养PhD项目，现任中关村人工智能研究院副院长，北京中关村学院战略规划办公室主任，中科院企业导师，《AI for Science》期刊副主编。前微软研究院首席研究员，微软科学基础模型负责人，多项人工智能世界冠军，训练了迄今最大的科学大模型。郑书新博士在《自然》大子刊及顶级国际人工智能会议发表一作和通讯论文20余篇，学术引用超过5000次。郑书新博士在清华大学、中科院和微软人工智能学院等担任客座讲师，长期讲授《机器学习方法与应用基础》和《高等机器学习》等课程。"
 
   # 研究活动
   research_activities:
@@ -234,9 +234,9 @@ weight: 10
 role: Deputy Director of Zhongguancun Institute of Artificial Intelligence
 
 # Organizations/Affiliations
-organizations:
-- name: ZGC
-  url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
+# organizations:
+# - name: ZGC
+#   url: "https://www.bjzgca.edu.cn/PicDetail.aspx?ID=327"
 
 # Short bio (displayed in user profile at end of posts)
 bio: From medical school to training in psychiatry and Computational Neuroscience PhD, moving on contributing to machine learning research and currently at the interface between neuroscience, machine learning, and computational psychiatry.

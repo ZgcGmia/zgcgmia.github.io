@@ -23,7 +23,7 @@ organizations:
 bio: I am currently a Master's student in Computer Technology in the joint training program between Shenzhen University and Shenzhen Institute of Technology.
 
 interests:
-- 大模型智能体
+- Large Model Agent
 - RAG
 
 education:
@@ -47,18 +47,18 @@ publications:
 projects:
   - title: "Jinaai Reader-llm"
     url: "https://huggingface.co/jinaai/reader-lm-1.5b"
-    description: "Readerllm是专注html2md的小模型，为清洗数据提供了便捷。"
+    description: "Readerllm is a small model focusing on html2md, which provides convenience for cleaning data."
   - title: "Jina Reranker v2"
     url: "https://huggingface.co/jinaai/jina-reranker-v2-base-multilingual"
-    description: "Rerankerv2是在code，tool,function-call,text2sqk等专用任务上提升并在原有重排任务有重大提升的模型"
+    description: "Rerankerv2 is a model that improves on specialized tasks such as code, tool, function-call, and text2sqk and significantly improves on the original reranking tasks."
 
 # Awards (获奖经历)
 awards:
-  - title: "湖南省优秀毕业生"
+  - title: "Outstanding Graduates of Hunan Province"
     year: "2024"
-  - title: "高教社杯全国大学生数学建模竞赛国家级二等奖"
+  - title: "Second Prize at the National Undergraduate Mathematical Modeling Competition in the Higher Education Press Cup"
     year: "2021"
-  - title: "本专科生国家奖学金"
+  - title: "National Scholarship for Undergraduate Students"
     year: "2022-2023"
 
 # # Honors (荣誉称号)
@@ -68,7 +68,7 @@ awards:
 
 # Personal interests/hobbies (兴趣爱好)
 hobbies:
-- 看书
+- Reading
 
 # Social/Academic Networking
 # For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons

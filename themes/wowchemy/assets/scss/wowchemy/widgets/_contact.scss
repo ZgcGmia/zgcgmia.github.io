@@ -26,6 +26,11 @@
 #map {
   height: 350px;
   width: 100%;
+
+  &:empty {
+    height: 0;
+    display: none;
+  }
 }
 
 // Prevent OpenStreetMap inheriting link color from section of a different theme variation.
@@ -33,4 +38,288 @@
 // from a dark widget page section.
 #map a {
   color: initial;
+}
+
+/*************************************************
+ *  Enhanced Contact Form & Info
+ **************************************************/
+
+.contact-form-wrapper {
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+  margin-bottom: 4rem;
+  width: 100%;
+
+  @media (max-width: 767px) {
+    padding: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  h3 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 2rem;
+    font-size: 1.75rem;
+    font-weight: 600;
+  }
+}
+
+.contact-form {
+  .row {
+    margin-bottom: 1rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+
+  .form-group {
+    margin-bottom: 1.5rem;
+
+    label {
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .form-control {
+      border: 2px solid #e9ecef;
+      border-radius: 8px;
+      padding: 0.75rem 1rem;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+
+      &:focus {
+        border-color: #007bff;
+        box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+      }
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+  }
+
+  .btn {
+    padding: 0.875rem 2.5rem;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    display: block;
+    margin: 2rem auto 0;
+    font-size: 1.05rem;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+    }
+  }
+}
+
+.contact-info-section {
+  margin-top: 3rem;
+
+  h3 {
+    color: #333;
+    font-weight: 700;
+    margin-bottom: 2.5rem;
+    text-align: center;
+    font-size: 1.75rem;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: #007bff;
+      border-radius: 2px;
+    }
+  }
+}
+
+.contact-info-wrapper {
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0,0,0,0.1);
+  width: 100%;
+
+  @media (max-width: 767px) {
+    padding: 1.5rem;
+  }
+}
+
+.contact-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+
+  @media (min-width: 576px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 992px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.contact-item {
+  background: white;
+  padding: 1.5rem 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  }
+
+  .contact-icon {
+    margin-bottom: 1rem;
+
+    i {
+      font-size: 2.5rem !important;
+    }
+  }
+
+  .contact-details {
+    flex: 1;
+    width: 100%;
+
+    h5 {
+      color: #333;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      font-size: 1.1rem;
+    }
+
+    p {
+      color: #666;
+      margin-bottom: 1rem;
+      line-height: 1.4;
+      font-size: 0.9rem;
+    }
+
+    .btn-sm {
+      padding: 0.4rem 0.8rem;
+      font-size: 0.8rem;
+      border-radius: 5px;
+    }
+  }
+
+  @media (max-width: 991px) {
+    flex-direction: row;
+    text-align: left;
+
+    .contact-icon {
+      margin-bottom: 0;
+      margin-right: 1rem;
+
+      i {
+        font-size: 2rem !important;
+      }
+    }
+  }
+}
+
+
+
+.appointment-section {
+  text-align: center;
+  margin-bottom: 0;
+
+  .btn {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 10px;
+  }
+}
+
+// Ensure no extra space at bottom of contact widget
+.wg-contact {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+// Completely override page layout for contact page
+html, body {
+  height: auto !important;
+  min-height: auto !important;
+  overflow-x: hidden !important;
+}
+
+body.page-wrapper {
+  min-height: auto !important;
+  height: auto !important;
+  display: block !important;
+  grid-template-rows: none !important;
+}
+
+.page-header {
+  position: relative !important;
+}
+
+.page-body {
+  flex-grow: 0 !important;
+  height: auto !important;
+  min-height: auto !important;
+}
+
+.page-footer {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+// Fix footer spacing
+footer, .site-footer {
+  margin: 0 !important;
+  padding: 1rem 0 !important;
+}
+
+// Ensure contact section doesn't have excessive height
+.home-section {
+  padding: 4rem 0 1rem 0 !important;
+  margin-bottom: 0 !important;
+}
+
+.home-section:last-child {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+// Override any template.scss rules
+.wg-contact {
+  padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+// Force minimal height for contact page
+body:has(.wg-contact) {
+  height: auto !important;
+  max-height: 100vh !important;
+}
+
+// Ensure no extra space after contact info
+.contact-info-section {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+.contact-info-wrapper {
+  margin-bottom: 0 !important;
 }
