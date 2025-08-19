@@ -7,6 +7,10 @@ title: ZGC AGI # Website name
 baseURL: 'https://ctrl-alt-wang.github.io/ZGC-AGI-Website/' # Website URL
 copyright: '' # Footer text, e.g. '© {year} Me'
 
+# Ensure relative URLs work correctly for GitHub Pages subpath
+relativeURLs: false
+canonifyURLs: true
+
 # Development server configuration
 development:
   server:
